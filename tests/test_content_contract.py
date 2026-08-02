@@ -40,6 +40,39 @@ class ContentContractTest(unittest.TestCase):
                     self.assertRegex(source["checked"], r"^\d{4}-\d{2}-\d{2}$")
         self.assertGreaterEqual(source_count, 20)
 
+    def test_analysis_principles_are_backed_by_three_evidence_entries(self):
+        stance = self.config.get("stance", {})
+        self.assertTrue(stance.get("title"))
+        self.assertTrue(stance.get("intro"))
+        self.assertTrue(stance.get("outro"))
+
+        evidence = {}
+        for path in sorted((ROOT / "course/data").glob("oe-*.json")):
+            blob = json.loads(path.read_text())
+            evidence.update({
+                condition["unit"]: condition
+                for condition in blob.get("conditions", [])
+                if condition.get("unit", "").startswith("concept-")
+            })
+
+        expected = {"concept-1", "concept-2", "concept-3"}
+        self.assertEqual(set(evidence), expected)
+        self.assertEqual(set(stance.get("verdicts", {})), expected)
+        for unit, condition in evidence.items():
+            self.assertTrue(condition.get("name"), unit)
+            self.assertTrue(condition.get("summary"), unit)
+            self.assertTrue(condition.get("citations"), unit)
+
+    def test_sql_foundation_starts_with_basic_queries_before_advanced_sql(self):
+        chapter = json.loads((ROOT / "course/data/ch4.json").read_text())
+        foundation = chapter["units"][0]
+        content = json.dumps(foundation, ensure_ascii=False)
+
+        for basic in ("SELECT", "WHERE", "GROUP BY"):
+            self.assertIn(basic, content)
+        for advanced in ("CTE", "ROW_NUMBER", "視窗函數"):
+            self.assertNotIn(advanced, content)
+
 
 if __name__ == "__main__":
     unittest.main()

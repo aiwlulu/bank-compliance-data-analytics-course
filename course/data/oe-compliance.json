@@ -1,0 +1,64 @@
+{
+  "conditions": [
+    {
+      "unit": "concept-1",
+      "name": "分析支援專業判斷，不自動認定違規",
+      "evidence_grade": "strong",
+      "summary": "法遵資料分析應把風險疑慮轉成可驗證假設與可覆核證據，協助授權人員採取行動；指標、規則或模型輸出本身不等於違規結論。",
+      "key_findings": [
+        "先定義決策對象、預期行動與可接受的錯誤，再決定資料與工具。",
+        "分析結果應保留資料截止點、規則版本、例外與人工覆核紀錄。",
+        "相關性、分數或預警命中只能支持調查，不能取代法規適用與個案判斷。"
+      ],
+      "caveats": "不同法規、產品與案件可能有特定義務；課程方法不能取代機構政策、法律意見或主管機關要求。",
+      "citations": [
+        {
+          "title": "Compliance and the compliance function in banks",
+          "url": "https://www.bis.org/publ/bcbs113.htm",
+          "year": 2005,
+          "journal": "Basel Committee on Banking Supervision"
+        }
+      ]
+    },
+    {
+      "unit": "concept-2",
+      "name": "控制強度要與風險相稱",
+      "evidence_grade": "strong",
+      "summary": "風險基礎方法要求依客戶、產品、通路、地域與交易情境配置控制，不是用單一分數或門檻對所有對象採取相同處置。",
+      "key_findings": [
+        "高風險代表需要較強的了解、監控與覆核，不必然等於拒絕往來。",
+        "每個門檻都應有風險理由、資料依據、擁有者、例外流程與定期校準。",
+        "控制成效要同時看誤報、漏報、處理時效與客戶影響，不能只追求命中率。"
+      ],
+      "caveats": "風險相稱不代表降低法定義務；遇到明確法規門檻或申報要求時，仍須依適用規範執行。",
+      "citations": [
+        {
+          "title": "Risk-Based Approach Guidance for the Banking Sector",
+          "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Risk-based-approach-banking-sector.html",
+          "year": 2014,
+          "journal": "Financial Action Task Force"
+        }
+      ]
+    },
+    {
+      "unit": "concept-3",
+      "name": "AI 與資料使用必須可追溯、可驗證、有人負責",
+      "evidence_grade": "strong",
+      "summary": "AI 可協助草擬查詢、整理資訊與產生測試案例，但敏感資料應留在核准環境並採最小揭露；模型輸出必須經驗證與人工覆核。",
+      "key_findings": [
+        "未經核准的工具不得接收客戶個資、案件內容、未公開內規或其他機密資訊。",
+        "提示詞、輸入資料版本、模型或工具版本、輸出驗證與人工簽核要能追溯。",
+        "無法安全使用真實資料時，應改用合成資料、去識別資料或核准的本地工具。"
+      ],
+      "caveats": "去識別與合成資料仍可能有重識別、偏差或不合理分布風險，使用前後都需要資料品質與隱私檢查。",
+      "citations": [
+        {
+          "title": "金融控股公司及銀行業內部控制及稽核制度實施辦法",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL049894&media=print",
+          "year": 2026,
+          "journal": "金融監督管理委員會主管法規系統"
+        }
+      ]
+    }
+  ]
+}
