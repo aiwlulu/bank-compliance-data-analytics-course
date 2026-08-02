@@ -84,8 +84,9 @@
 
 .StanceCard__verdict {
   margin-bottom: var(--base-size-12);
-  padding-left: var(--base-size-12);
-  border-left: 3px solid var(--fgColor-done);
+  padding: var(--base-size-8) var(--base-size-12);
+  background-color: var(--bgColor-done-muted);
+  border-radius: var(--borderRadius-small);
   font-weight: 600;
 }
 

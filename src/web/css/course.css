@@ -116,8 +116,6 @@
   width: 100%;
   padding: var(--base-size-12) var(--base-size-16);
   background-color: transparent;
-  border: 0;
-  text-align: left;
 }
 
 .Unit__header:hover,
@@ -137,6 +135,19 @@
   background-color: var(--bgColor-default);
   color: transparent;
   transition: all 0.12s ease;
+}
+
+.Unit__toggle {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--base-size-12);
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  text-align: left;
 }
 
 .Unit__check:hover {

@@ -233,7 +233,6 @@ body.is-resizing iframe {
   padding: 7px var(--base-size-12);
   background: none;
   border: 0;
-  border-left: 2px solid transparent;
   text-align: left;
   color: var(--fgColor-default);
 }
@@ -244,7 +243,7 @@ body.is-resizing iframe {
 
 .PlaylistItem.is-playing {
   background-color: var(--bgColor-accent-muted);
-  border-left-color: var(--fgColor-accent);
+  font-weight: 600;
 }
 
 .PlaylistItem.is-done .PlaylistItem__name {
@@ -441,7 +440,7 @@ body[data-tab="player"] {
   padding: 8px 18px;
   font-size: 20px;
   font-weight: 600;
-  color: #fff;
+  color: var(--fgColor-onEmphasis);
   background-color: rgba(0, 0, 0, 0.72);
   border-radius: var(--borderRadius-medium);
   opacity: 0;

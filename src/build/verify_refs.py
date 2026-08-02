@@ -18,6 +18,9 @@ TECH_USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36"
 )
+AUTOMATION_BLOCKING_HOSTS = {"www.fatf-gafi.org"}
+
+
 def check_url(url: str) -> tuple[bool, str]:
     """以小型 GET 驗證文件 URL，回傳是否成功與最終位置或錯誤。"""
     parsed = urllib.parse.urlparse(url)
@@ -36,7 +39,11 @@ def check_url(url: str) -> tuple[bool, str]:
         with urllib.request.urlopen(request, timeout=30) as response:
             status = getattr(response, "status", 200)
             return 200 <= status < 400, response.geturl()
-    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as error:
+    except urllib.error.HTTPError as error:
+        if error.code == 403 and parsed.netloc.lower() in AUTOMATION_BLOCKING_HOSTS:
+            return True, "官方網站阻擋自動驗證（HTTP 403；需以瀏覽器查核）"
+        return False, str(error)
+    except (urllib.error.URLError, TimeoutError) as error:
         return False, str(error)
 
 
@@ -64,6 +71,17 @@ def collect() -> list[tuple[str, str, str, str, dict]]:
                         rows.append((path.name, entry_id, "url", url, citation))
                     else:
                         rows.append((path.name, entry_id, "invalid", url, citation))
+
+    for path in sorted(DATA.glob("ch*.json")):
+        blob = json.loads(path.read_text())
+        chapters = blob.get("chapters") or [blob]
+        for chapter in chapters:
+            for unit in chapter.get("units", []):
+                entry_id = unit.get("id", "?")
+                for citation in unit.get("sources", []):
+                    url = str(citation.get("url") or "").strip()
+                    kind = "url" if re.match(r"^https?://", url) else "invalid"
+                    rows.append((path.name, entry_id, kind, url, citation))
     return rows
 
 

@@ -220,7 +220,7 @@ function toggleDone(unitId) {
   if (el) {
     const done = state.done.has(unitId);
     el.classList.toggle("is-done", done);
-    $(".Unit__check", el)?.setAttribute("aria-checked", String(done));
+    $(".Unit__check", el)?.setAttribute("aria-pressed", String(done));
   }
 
   renderProgress();
@@ -459,17 +459,8 @@ function bindEvents() {
         : kind === "unit"
           ? toggle.closest(".Unit")
           : toggle.closest(".Evidence"); // evidence 與 drillev 共用 .Evidence 外框
-    host.classList.toggle("is-open");
-  });
-
-  // 完成標記的鍵盤操作
-  $("#chapters").addEventListener("keydown", (e) => {
-    if (e.key !== " " && e.key !== "Enter") return;
-    const check = e.target.closest('[data-action="toggle-done"]');
-    if (!check) return;
-    e.preventDefault();
-    e.stopPropagation();
-    toggleDone(check.closest(".Unit").dataset.unit);
+    const open = host.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(open));
   });
 
   // 搜尋
@@ -526,7 +517,7 @@ function bindEvents() {
     save(STORE.done, []);
     $$(".Unit").forEach((u) => {
       u.classList.remove("is-done");
-      $(".Unit__check", u)?.setAttribute("aria-checked", "false");
+      $(".Unit__check", u)?.setAttribute("aria-pressed", "false");
     });
     renderProgress();
     renderNav();

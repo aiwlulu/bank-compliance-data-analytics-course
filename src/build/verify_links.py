@@ -84,7 +84,8 @@ def main() -> int:
         print("✓ 全部連結有效")
 
     alive = len(urls) - len(dead)
-    print(f"\n有效 {alive} / {len(urls)}（{alive / len(urls) * 100:.1f}%）")
+    coverage = alive / len(urls) * 100 if urls else 100.0
+    print(f"\n有效 {alive} / {len(urls)}（{coverage:.1f}%）")
     return 1 if dead and not prune else 0
 
 

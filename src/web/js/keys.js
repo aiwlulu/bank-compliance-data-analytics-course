@@ -90,7 +90,7 @@ function toggleSheet(force) {
       <div class="KeySheet__box" role="dialog" aria-label="鍵盤快捷鍵">
         <div class="KeySheet__head">
           ${icon("info", 16)}<strong>鍵盤快捷鍵</strong>
-          <button class="btn btn-invisible btn-icon" data-close type="button">${icon("x", 16)}</button>
+          <button class="btn btn-invisible btn-icon" data-close type="button" aria-label="關閉鍵盤快捷鍵說明">${icon("x", 16)}</button>
         </div>
         <div class="KeySheet__cols">
           ${SHEET.map(

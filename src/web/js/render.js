@@ -79,7 +79,7 @@ const langLabel = (l) => (CFG.languages || {})[l] || l || "其他";
 /** 主課可能有多個語言版本，用小分頁切換 */
 function lessonBox(u) {
   const lessons = (u.lessons || (u.lesson ? [u.lesson] : [])).filter(Boolean);
-  if (!lessons.length) return videoCard(null);
+  if (!lessons.length) return "";
   if (lessons.length === 1) return videoCard(lessons[0]);
 
   return `
@@ -102,6 +102,35 @@ function lessonBox(u) {
         )
         .join("")}
     </div>`;
+}
+
+function analysisGuidance(u) {
+  const guidance = [
+    u.decision
+      ? `<div class="Assessment"><span class="Assessment__icon">${icon("target", 16)}</span><span><span class="Assessment__label">判斷重點</span>${esc(u.decision)}</span></div>`
+      : "",
+    u.ai_boundary
+      ? `<div class="Assessment"><span class="Assessment__icon">${icon("brain", 16)}</span><span><span class="Assessment__label">AI 使用邊界</span>${esc(u.ai_boundary)}</span></div>`
+      : "",
+  ];
+
+  if (u.sources?.length) {
+    guidance.push(`
+      <div class="Assessment">
+        <span class="Assessment__icon">${icon("book-open", 16)}</span>
+        <span>
+          <span class="Assessment__label">官方來源</span>
+          ${u.sources
+            .map(
+              (source) =>
+                `<a href="${esc(source.url)}" target="_blank" rel="noopener">${esc(source.title)}</a>${source.checked ? ` <small>（查核：${esc(source.checked)}）</small>` : ""}`,
+            )
+            .join("<br>")}
+        </span>
+      </div>`);
+  }
+
+  return guidance.join("");
 }
 
 /* --- 補充影片清單 -------------------------------------------------------- */
@@ -323,18 +352,22 @@ export function renderUnit(u, done) {
   return `
     <article class="Unit${done ? " is-done" : ""}" id="${esc(u.id)}" data-unit="${esc(u.id)}"
              data-facets="${esc(allFacets.join("|"))}">
-      <button class="Unit__header" type="button" data-toggle="unit">
-        <span class="Unit__check" data-action="toggle-done" role="checkbox"
-              aria-checked="${done}" tabindex="0" title="標記為完成">${icon("check", 12)}</span>
-        <span class="Unit__main">
-          <span class="Unit__title">${esc(u.name)} ${badges}</span>
-          ${u.summary ? `<span class="Unit__summary">${esc(u.summary)}</span>` : ""}
-        </span>
-        <span class="Unit__chevron">${icon("chevron-right", 16)}</span>
-      </button>
+      <div class="Unit__header">
+        <button class="Unit__check" data-action="toggle-done" type="button"
+                aria-pressed="${done}" aria-label="標記 ${esc(u.name)}為完成" title="標記為完成">${icon("check", 12)}</button>
+        <button class="Unit__toggle" type="button" data-toggle="unit"
+                aria-expanded="false" aria-controls="${esc(u.id)}-body">
+          <span class="Unit__main">
+            <span class="Unit__title">${esc(u.name)} ${badges}</span>
+            ${u.summary ? `<span class="Unit__summary">${esc(u.summary)}</span>` : ""}
+          </span>
+          <span class="Unit__chevron">${icon("chevron-right", 16)}</span>
+        </button>
+      </div>
 
-      <div class="Unit__body">
+      <div class="Unit__body" id="${esc(u.id)}-body">
         ${lessonBox(u)}
+        ${analysisGuidance(u)}
         ${
           u.assessment
             ? `<div class="Assessment">

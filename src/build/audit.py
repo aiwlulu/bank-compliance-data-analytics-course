@@ -661,7 +661,12 @@ def audit_depth(cfg: dict, units: list[dict], opts: dict, rep: Report) -> None:
         rep.warn(sec, f"{len(nowhy)} 堂主課沒有寫選片理由 why", nowhy)
 
     # 單元層級實證
-    ev_units, bad_grade = set(), []
+    ev_units = {
+        row["unit"].get("id")
+        for row in units
+        if row["unit"].get("id") and row["unit"].get("sources")
+    }
+    bad_grade = []
     for path in sorted(DATA.glob("oe-*.json")):
         blob = load_json(path)
         for cond in (blob or {}).get("conditions", []) if isinstance(blob, dict) else []:

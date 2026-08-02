@@ -5,7 +5,7 @@
 :root {
   color-scheme: light dark;
 
-  --bgColor-default: #ffffff;
+  --bgColor-default: #fdfefe;
   --bgColor-muted: #f6f8fa;
   --bgColor-inset: #f6f8fa;
   --bgColor-neutral-muted: #818b981f;
@@ -21,7 +21,7 @@
 
   --fgColor-default: #1f2328;
   --fgColor-muted: #59636e;
-  --fgColor-onEmphasis: #ffffff;
+  --fgColor-onEmphasis: #f8fafc;
   --fgColor-accent: #0969da;
   --fgColor-success: #1a7f37;
   --fgColor-attention: #9a6700;

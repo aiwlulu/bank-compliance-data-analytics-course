@@ -393,8 +393,9 @@
 .DrillEvCat__take {
   display: block;
   margin-top: 2px;
-  padding-left: var(--base-size-8);
-  border-left: 2px solid var(--borderColor-default);
+  padding: var(--base-size-4) var(--base-size-8);
+  background-color: var(--bgColor-muted);
+  border-radius: var(--borderRadius-small);
   color: var(--fgColor-muted);
 }
 

@@ -189,11 +189,11 @@
 .btn-primary {
   color: var(--fgColor-onEmphasis);
   background-color: var(--fgColor-success);
-  border-color: color-mix(in srgb, var(--fgColor-success) 70%, #000);
+  border-color: color-mix(in srgb, var(--fgColor-success) 78%, var(--fgColor-default));
 }
 
 .btn-primary:hover {
-  background-color: color-mix(in srgb, var(--fgColor-success) 88%, #000);
+  background-color: color-mix(in srgb, var(--fgColor-success) 88%, var(--fgColor-default));
 }
 
 .btn-primary svg {
