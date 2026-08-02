@@ -1,0 +1,37 @@
+{
+  "site": {
+    "project": "bank-compliance-data-analytics-course",
+    "name": "銀行法遵資料分析實戰課程",
+    "url": "https://bank-compliance-data-analytics-course.pages.dev",
+    "locale": "zh-Hant-TW",
+    "ogLocale": "zh_TW",
+    "brandIcon": "shield-check",
+    "title": "銀行法遵資料分析實戰課程｜從風險判斷到作品集",
+    "description": "以臺灣銀行法遵為主、國際框架為輔，透過 KYC、AML、制裁名單與管理儀表板案例學會資料分析。",
+    "keywords": ["銀行法遵", "AML", "KYC", "資料分析", "Power BI", "作品集"],
+    "audience": "臺灣銀行業法遵、洗錢防制與內部稽核人員；不要求程式設計背景",
+    "about": ["銀行法遵", "防制洗錢", "客戶審查", "資料分析", "模型治理"],
+    "learningResourceType": ["自學課程", "實作案例", "作品集專案"]
+  },
+  "hero": {
+    "eyebrow": "法遵人員的案例式資料分析路徑",
+    "heading": "先判斷風險，再讓資料支持決策",
+    "lede": "從臺灣銀行法遵情境出發，用最精簡的 Excel、SQL、Python 與 Power BI，完成可說明、可驗證、可放入作品集的分析案例。"
+  },
+  "chapters": [
+    {"code": "CH0", "title": "法遵分析思維與 AI 協作", "source": "ch0"},
+    {"code": "CH1", "title": "臺灣銀行法遵與國際框架", "source": "ch1"},
+    {"code": "CH2", "title": "銀行資料、隱私與分析治理", "source": "ch2"},
+    {"code": "CH3", "title": "Excel 資料品質與控制檢核", "source": "ch3"},
+    {"code": "CH4", "title": "SQL 法遵查詢與監控指標", "source": "ch4"},
+    {"code": "CH5", "title": "KYC、CDD、EDD 與客戶風險", "source": "ch5"},
+    {"code": "CH6", "title": "AML 交易監控與預警調查", "source": "ch6"},
+    {"code": "CH7", "title": "制裁、PEP 與名單篩檢", "source": "ch7"},
+    {"code": "CH8", "title": "Power BI 法遵儀表板與報告", "source": "ch8"},
+    {"code": "CH9", "title": "模型風險、成效驗證與 Capstone", "source": "ch9"}
+  ],
+  "footer": {
+    "disclaimer": "本課程僅供教育與作品集練習，屬非法律意見、非監理意見，也不是個案處理建議。法規可能修正，實務運用前應查閱最新官方資料並依機構政策覆核。",
+    "credits": "案例資料均為合成資料；法規與框架連結指向主管機關或國際組織的官方來源。"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "id": "kyc-risk-rating",
+      "title": "KYC 客戶風險分級與覆核佇列",
+      "risk_hypothesis": "客戶、地域、產品與交易特徵的組合可支持一致且可解釋的風險分級。",
+      "dataset": "datasets/synthetic_customers.csv",
+      "deliverables": ["風險因子字典", "分級結果", "人工覆核清單", "Case Study"],
+      "ai_prompt": "請依資料字典產生可讀的風險分級 SQL，逐條說明規則，不要虛構法定門檻。",
+      "validation": ["抽樣覆核", "敏感度分析", "缺值影響", "分群分布"],
+      "governance": ["版本控管", "規則核准", "定期重評", "人工決策留痕"]
+    },
+    {
+      "id": "aml-monitoring",
+      "title": "AML 交易監控與誤報分析",
+      "risk_hypothesis": "依客戶背景校準的交易情境能找出值得調查的異常，而非只依單一金額切點。",
+      "dataset": "datasets/synthetic_transactions.csv",
+      "deliverables": ["監控情境", "alert 清單", "誤報分析", "調查紀錄"],
+      "ai_prompt": "請把監控情境轉成 SQL，保留參數並說明每個欄位如何影響 alert。",
+      "validation": ["歷史回測", "alert volume", "命中率", "漏報限制"],
+      "governance": ["參數核准", "案件留痕", "調整理由", "獨立驗證"]
+    },
+    {
+      "id": "sanctions-screening",
+      "title": "制裁名單模糊比對與人工覆核",
+      "risk_hypothesis": "正規化與分級比對能提高名稱變體的召回率，同時以第二識別欄位控制誤報。",
+      "dataset": "datasets/synthetic_screening.csv",
+      "deliverables": ["正規化規則", "候選名單", "覆核決策表", "限制說明"],
+      "ai_prompt": "請產生簡短 Python 名稱比對範例，輸出相似度與理由，不要自動作成最終制裁判定。",
+      "validation": ["已知變體測試", "閾值比較", "誤報與漏報", "人工覆核一致性"],
+      "governance": ["名單日期", "比對版本", "人工覆核", "升級與通報"]
+    },
+    {
+      "id": "compliance-dashboard",
+      "title": "法遵管理儀表板與 Case Study",
+      "risk_hypothesis": "具備口徑、趨勢、積壓與資料品質資訊的指標，能支持管理階層採取行動。",
+      "dataset": "datasets/synthetic_alerts.csv",
+      "deliverables": ["Power BI 儀表板", "指標字典", "管理摘要", "完整 Case Study"],
+      "ai_prompt": "請依指標字典建議最少的 DAX measure，並指出不可由圖表推論的事項。",
+      "validation": ["總數勾稽", "篩選器測試", "指標口徑", "決策可行性"],
+      "governance": ["資料血緣", "存取控制", "更新頻率", "例外說明"]
+    }
+  ]
+}
