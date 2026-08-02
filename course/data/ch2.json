@@ -1,0 +1,4 @@
+{"chapter":"CH2","title":"銀行資料、隱私與分析治理","units":[
+  {"id":"ch2-u1","name":"客戶、帳戶、交易與案件資料模型","type":"foundation","summary":"理解主檔、交易事件、名單版本、alert 與調查案件的關聯與時間性。","decision":"先定義觀察單位與時間點，避免把今天的客戶資料錯套到歷史交易。","ai_boundary":"AI 可協助畫模型與產生合成資料，不得在未授權情況下接觸真實客戶資料。","assessment":"畫出客戶、實質受益人、帳戶、交易、名單、alert 與 case 的關聯，為每張表標示主鍵、時間欄位、資料擁有者、更新頻率與兩項品質控制。","tight":["時間一致性與資料血緣"],"weak":["只靠姓名連接不同來源"],"sources":[{"title":"金融機構防制洗錢辦法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=GL002155","checked":"2026-08-02"}],"drills":[]},
+  {"id":"ch2-u2","name":"個資、最小使用與合成資料","type":"design","summary":"用目的限制、最小欄位、權限、遮罩與保存期限管理分析資料。","decision":"若作品集不需真實資料，就一律使用可公開的合成資料。","ai_boundary":"AI 生成的資料仍要檢查是否意外重現真實紀錄或造成不合理偏差。","assessment":"替作品集資料做一份資料保護評估，逐欄說明必要性、敏感度、遮罩方式、保存期限、存取角色與刪除方法，並證明資料均為合成且不可回推真人。","tight":["目的限制與資料最小化"],"weak":["以去掉姓名就當作完整匿名"],"sources":[{"title":"個人資料保護法","url":"https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021","checked":"2026-08-02"}],"drills":[]}
+]}

@@ -1,0 +1,4 @@
+{"chapter":"CH4","title":"SQL 法遵查詢與監控指標","units":[
+  {"id":"ch4-u1","name":"用最少 SQL 回答法遵問題","type":"foundation","summary":"只學篩選、彙總、連接、條件判斷與視窗函數等案例所需語法。","decision":"先寫期待輸出與手算樣本，再請 AI 草擬 SQL。","ai_boundary":"AI 產生的查詢必須檢查 join 膨脹、NULL、時間邊界、幣別與重複資料。","assessment":"使用合成交易資料建立每日客戶彙總，輸出交易筆數、金額、交易對手數與跨境占比；以五位客戶手算結果驗證，並記錄兩種可能造成重複計算的連接方式。","tight":["先定義資料粒度"],"weak":["查詢能跑就當成正確"],"sources":[{"title":"金融機構防制洗錢辦法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=GL002155","checked":"2026-08-02"}],"drills":[]},
+  {"id":"ch4-u2","name":"指標口徑、趨勢與例外佇列","type":"case-study","summary":"區分存量、流量、比率與處理時效，讓指標真正支持行動。","decision":"每個指標都要有擁有者、門檻理由與超標後的處置。","ai_boundary":"AI 可協助產生查詢與測試，不能憑空設定法定或機構門檻。","assessment":"定義五個 alert 管理指標，寫出分子、分母、資料截止時間、排除項目、負責人與行動門檻；用 SQL 產生結果並測試零分母、跨月案件與重開案件。","tight":["口徑與行動綁定"],"weak":["只追求單一命中率"],"sources":[{"title":"銀行業防制洗錢及打擊資恐內部控制與稽核制度實施辦法","url":"https://law.fsc.gov.tw/LawContentSearch.aspx?id=GL002562","checked":"2026-08-02"}],"drills":[]}
+]}

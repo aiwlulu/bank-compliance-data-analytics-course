@@ -18,18 +18,93 @@
     "heading": "先判斷風險，再讓資料支持決策",
     "lede": "從臺灣銀行法遵情境出發，用最精簡的 Excel、SQL、Python 與 Power BI，完成可說明、可驗證、可放入作品集的分析案例。"
   },
-  "chapters": [
-    {"code": "CH0", "title": "法遵分析思維與 AI 協作", "source": "ch0"},
-    {"code": "CH1", "title": "臺灣銀行法遵與國際框架", "source": "ch1"},
-    {"code": "CH2", "title": "銀行資料、隱私與分析治理", "source": "ch2"},
-    {"code": "CH3", "title": "Excel 資料品質與控制檢核", "source": "ch3"},
-    {"code": "CH4", "title": "SQL 法遵查詢與監控指標", "source": "ch4"},
-    {"code": "CH5", "title": "KYC、CDD、EDD 與客戶風險", "source": "ch5"},
-    {"code": "CH6", "title": "AML 交易監控與預警調查", "source": "ch6"},
-    {"code": "CH7", "title": "制裁、PEP 與名單篩檢", "source": "ch7"},
-    {"code": "CH8", "title": "Power BI 法遵儀表板與報告", "source": "ch8"},
-    {"code": "CH9", "title": "模型風險、成效驗證與 Capstone", "source": "ch9"}
+  "ui": {
+    "searchPlaceholder": "搜尋法遵主題、分析方法或案例…",
+    "tabs": {"course": "課程地圖", "player": "專注學習", "stance": "分析原則"},
+    "progressLabel": "學習進度",
+    "facetLabel": "依法遵面向篩選",
+    "assessmentLabel": "完成這項實作",
+    "tightLabel": "判斷重點",
+    "weakLabel": "常見風險",
+    "lessonLabel": "參考資源",
+    "drillEvidenceLabel": "案例來源",
+    "unitEvidenceLabel": "規範查核",
+    "problemType": "case-study",
+    "facetClear": "清除篩選",
+    "facetPrefix": "法遵面向",
+    "emptyTitle": "找不到符合的單元",
+    "emptyHint": "換個關鍵字或清除篩選後再試一次。",
+    "playlistSearch": "搜尋學習清單…",
+    "prevLabel": "上一個資源",
+    "nextLabel": "下一個資源",
+    "doneLabel": "標記完成",
+    "openExternal": "開啟外部資源",
+    "moreLabel": "實作說明",
+    "discussLabel": "討論",
+    "discussNote": "請勿在公開討論中揭露客戶、案件或內部控制資訊。",
+    "filterAll": "全部",
+    "lessonNoun": "個學習單元",
+    "drillNoun": "個延伸練習",
+    "stats": [
+      {"icon": "layers", "field": "lesson_units", "label": "個學習單元"},
+      {"icon": "target", "field": "problem_units", "label": "個案例單元"},
+      {"icon": "shield-check", "field": "evidence_checked", "label": "項規範查核"}
+    ],
+    "unitTypes": {"foundation": "核心觀念", "design": "控制設計", "compare": "框架比較", "case-study": "作品集實作"}
+  },
+  "kinds": [
+    {"id": "principle", "label": "規範原則", "tone": "accent"},
+    {"id": "walkthrough", "label": "操作示範", "tone": "success"},
+    {"id": "tradeoff", "label": "風險取捨", "tone": "attention"},
+    {"id": "failure", "label": "控制失效", "tone": "danger"}
   ],
+  "grades": [
+    {"id": "strong", "label": "官方規範", "tone": "success"},
+    {"id": "moderate", "label": "實務指引", "tone": "accent"},
+    {"id": "limited", "label": "情境限定", "tone": "attention"},
+    {"id": "contested", "label": "需專業判斷", "tone": "danger"}
+  ],
+  "languages": {"zh": "繁中", "en": "English"},
+  "nav": [
+    {"title": "基礎", "chapters": ["CH0", "CH1", "CH2"]},
+    {"title": "分析工具", "chapters": ["CH3", "CH4"]},
+    {"title": "法遵案例", "chapters": ["CH5", "CH6", "CH7"]},
+    {"title": "作品集", "chapters": ["CH8", "CH9"]}
+  ],
+  "chapters": [
+    {"code": "CH0", "title": "法遵分析思維與 AI 協作", "icon": "brain", "source": "ch0", "units": 2, "drills": 0},
+    {"code": "CH1", "title": "臺灣銀行法遵與國際框架", "icon": "shield-check", "source": "ch1", "units": 2, "drills": 0},
+    {"code": "CH2", "title": "銀行資料、隱私與分析治理", "icon": "database", "source": "ch2", "units": 2, "drills": 0},
+    {"code": "CH3", "title": "Excel 資料品質與控制檢核", "icon": "clipboard-check", "source": "ch3", "units": 2, "drills": 0},
+    {"code": "CH4", "title": "SQL 法遵查詢與監控指標", "icon": "code", "source": "ch4", "units": 2, "drills": 0},
+    {"code": "CH5", "title": "KYC、CDD、EDD 與客戶風險", "icon": "user-round", "source": "ch5", "units": 2, "drills": 0},
+    {"code": "CH6", "title": "AML 交易監控與預警調查", "icon": "siren", "source": "ch6", "units": 2, "drills": 0},
+    {"code": "CH7", "title": "制裁、PEP 與名單篩檢", "icon": "scan-line", "source": "ch7", "units": 2, "drills": 0},
+    {"code": "CH8", "title": "Power BI 法遵儀表板與報告", "icon": "chart-no-axes-combined", "source": "ch8", "units": 2, "drills": 0},
+    {"code": "CH9", "title": "模型風險、成效驗證與 Capstone", "icon": "graduation-cap", "source": "ch9", "units": 2, "drills": 0}
+  ],
+  "audit": {
+    "drillsPerUnit": {"min": 0, "max": 1},
+    "metaCoverage": 0,
+    "minViews": 0,
+    "requireAssessment": ["foundation", "design", "compare", "case-study"],
+    "minAssessmentChars": 60,
+    "minCitations": 0,
+    "allowMissingUrls": 0
+  },
+  "landing": {
+    "howTitle": "怎麼使用這門課",
+    "steps": [
+      {"icon": "target", "title": "先定義決策", "body": "說清楚風險假設、利害關係人與分析後要採取的行動。"},
+      {"icon": "database", "title": "再檢查資料", "body": "確認粒度、品質、時間點、權限與限制，再選擇最小工具。"},
+      {"icon": "clipboard-check", "title": "最後留下證據", "body": "驗證結果，記錄誤報與漏報，讓另一位覆核者可以重做。"}
+    ],
+    "stanceTitle": "分析不是自動判案",
+    "stanceLede": "模型、規則與圖表只支援專業判斷；個案決策、監理義務與客戶影響仍需授權人員覆核。",
+    "chaptersTitle": "十章，從法遵問題走到可覆核作品集",
+    "ctaTitle": "從一個真實工作問題開始",
+    "ctaLede": "20 個精簡單元與 4 個作品集專案，技術只學到足以完成案例。"
+  },
   "footer": {
     "disclaimer": "本課程僅供教育與作品集練習，屬非法律意見、非監理意見，也不是個案處理建議。法規可能修正，實務運用前應查閱最新官方資料並依機構政策覆核。",
     "credits": "案例資料均為合成資料；法規與框架連結指向主管機關或國際組織的官方來源。"

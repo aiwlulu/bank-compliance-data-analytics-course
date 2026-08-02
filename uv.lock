@@ -3,7 +3,7 @@ revision = 1
 requires-python = ">=3.11"
 
 [[package]]
-name = "backend-system-design-course"
+name = "bank-compliance-data-analytics-course"
 version = "1.0.0"
 source = { virtual = "." }
 

@@ -1,0 +1,4 @@
+{"chapter":"CH3","title":"Excel 資料品質與控制檢核","units":[
+  {"id":"ch3-u1","name":"資料品質剖析與勾稽","type":"case-study","summary":"用樞紐分析、條件格式與簡單公式找出缺值、重複、異常值與總數差異。","decision":"品質異常會不會改變法遵決策，比單純追求零缺值更重要。","ai_boundary":"AI 可建議公式，但必須用已知小樣本驗證結果，不能只看公式語法正確。","assessment":"對合成客戶資料完成欄位完整率、唯一性、有效值域、日期合理性與跨表勾稽，建立問題清單並依可能造成的誤報、漏報與報表錯誤排優先順序。","tight":["以決策影響排序"],"weak":["只報缺值百分比"],"sources":[{"title":"金融機構防制洗錢辦法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=GL002155","checked":"2026-08-02"}],"drills":[]},
+  {"id":"ch3-u2","name":"可覆核的 Excel 控制底稿","type":"design","summary":"把輸入、轉換、例外、覆核與輸出分區，讓其他人能重做同一結果。","decision":"若步驟無法由另一位覆核者重現，就不能作為可靠控制證據。","ai_boundary":"AI 可產生公式說明與測試案例，最終底稿仍需人工驗算與版本留存。","assessment":"建立一份 KYC 到期覆核底稿，分開原始資料、參數、計算與例外清單，加入筆數與金額勾稽、公式保護、更新日期、製作者與覆核者欄位。","tight":["輸入與輸出勾稽"],"weak":["直接覆寫原始資料"],"sources":[{"title":"金融控股公司及銀行業內部控制及稽核制度實施辦法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=FL049894&media=print","checked":"2026-08-02"}],"drills":[]}
+]}

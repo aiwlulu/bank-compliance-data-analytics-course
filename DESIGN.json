@@ -1,0 +1,16 @@
+{
+  "product": "bank-compliance-data-analytics-course",
+  "tone": ["calm", "credible", "reviewable"],
+  "principles": [
+    "decision before tool",
+    "visible AI boundary",
+    "dated official sources",
+    "synthetic data only",
+    "keyboard and mobile accessible"
+  ],
+  "colorIntent": {
+    "primary": "muted teal-blue",
+    "neutral": "cool slate",
+    "danger": "reserved for control risk"
+  }
+}
