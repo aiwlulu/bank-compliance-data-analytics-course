@@ -1,4 +1,108 @@
-{"chapter":"CH5","title":"KYC、CDD、EDD 與客戶風險","units":[
-  {"id":"ch5-u1","name":"KYC 風險因子與可解釋分級","type":"case-study","summary":"把客戶、地域、產品、通路與交易風險轉成可追溯的評估。","decision":"分數只是支持風險判斷的工具，不是自動替代 EDD 或結案。","ai_boundary":"AI 可協助產生分級規則與敏感度表，不能虛構監理權重或核定個案風險。","assessment":"完成 KYC 作品一：建立風險因子字典、分級規則與覆核清單，比較兩組權重下的客戶遷移，挑十筆邊界案例說明人工覆核理由與治理控制。","tight":["因子可解釋且可回溯"],"weak":["把權重包裝成法規要求"],"sources":[{"title":"FATF Recommendations","url":"https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Feburary%202025%20FATF%20Recommendations.pdf","checked":"2026-08-02"}],"drills":[]},
-  {"id":"ch5-u2","name":"持續審查、EDD 與覆核排程","type":"design","summary":"依風險與事件觸發更新資料，兼顧比例原則與客戶權益。","decision":"資料逾期不是一律凍結；措施要按風險、重要性與合理性分級。","ai_boundary":"AI 可整理待辦與草擬客戶聯繫文字，個案限制措施與 EDD 結論需授權人員決定。","assessment":"為合成客戶建立定期與事件觸發覆核佇列，列出優先級、缺漏資料、聯繫紀錄、暫時控制與升級條件，並檢查規則是否對低風險客戶造成不成比例影響。","tight":["風險基礎與比例原則"],"weak":["資料逾期一律相同處置"],"sources":[{"title":"金融機構應落實以風險為基礎執行確認客戶身分及持續審查","url":"https://law.fsc.gov.tw/LawContent.aspx?id=GL003304","checked":"2026-08-02"}],"drills":[]}
-]}
+{
+  "chapter": "CH5",
+  "title": "KYC、CDD、EDD 與客戶風險",
+  "units": [
+    {
+      "id": "ch5-u1",
+      "name": "KYC 風險因子與可解釋分級",
+      "type": "case-study",
+      "summary": "把客戶、地域、產品、通路與交易風險轉成可追溯的評估。",
+      "decision": "分數只是支持風險判斷的工具，不是自動替代 EDD 或結案。",
+      "ai_boundary": "AI 可協助產生分級規則與敏感度表，不能虛構監理權重或核定個案風險。",
+      "assessment": "完成 KYC 作品一：建立風險因子字典、分級規則與覆核清單，比較兩組權重下的客戶遷移，挑十筆邊界案例說明人工覆核理由與治理控制。",
+      "tight": [
+        "因子可解釋且可回溯"
+      ],
+      "weak": [
+        "把權重包裝成法規要求"
+      ],
+      "sources": [
+        {
+          "title": "FATF Recommendations",
+          "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Feburary%202025%20FATF%20Recommendations.pdf",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "風險評分權重演練",
+          "kind": "principle",
+          "target": "理解風險因子加權如何形成低/中/高分級並可被追溯說明",
+          "dose": "調整 labs/kyc_risk_rating.sql 中的 :high_weight/:medium_weight/:pep_weight/:unverified_weight 參數，觀察分級邊界客戶的變化，並寫下每個權重的核准依據。",
+          "title": "Mastering Customer Risk Scoring in AML: Low, Medium, and High Risk",
+          "channel": "FinCrime Agent",
+          "url": "https://www.youtube.com/watch?v=9dlk-WDg_T4",
+          "duration": "10:46"
+        },
+        {
+          "name": "KYC 風險評等失靈案例",
+          "kind": "failure",
+          "target": "看見未落實可追溯風險評等會如何讓高風險非居民客戶長期未被攔截",
+          "dose": "看完後對照 kyc_risk_rating.sql 的評分邏輯，列出若你是稽核者，會針對哪個風險因子的缺漏提出質疑。",
+          "title": "Danske Bank: Europe's largest money laundering scandal",
+          "channel": "Quest Means Business",
+          "url": "https://www.youtube.com/watch?v=2KnR0lOH1dk",
+          "duration": "4:46"
+        }
+      ],
+      "lesson": {
+        "title": "KYC Risk Assessment Process Explained – Real-World Screening Guide! | Module 3",
+        "channel": "Imarticus Learning",
+        "url": "https://www.youtube.com/watch?v=0kd70hFI0vQ",
+        "duration": "9:06",
+        "why": "完整走過風險因子蒐集、評估到可追溯結論的流程，呼應本單元「分數只是工具、不能替代判斷」的核心決策。"
+      }
+    },
+    {
+      "id": "ch5-u2",
+      "name": "持續審查、EDD 與覆核排程",
+      "type": "design",
+      "summary": "依風險與事件觸發更新資料，兼顧比例原則與客戶權益。",
+      "decision": "資料逾期不是一律凍結；措施要按風險、重要性與合理性分級。",
+      "ai_boundary": "AI 可整理待辦與草擬客戶聯繫文字，個案限制措施與 EDD 結論需授權人員決定。",
+      "assessment": "為合成客戶建立定期與事件觸發覆核佇列，列出優先級、缺漏資料、聯繫紀錄、暫時控制與升級條件，並檢查規則是否對低風險客戶造成不成比例影響。",
+      "tight": [
+        "風險基礎與比例原則"
+      ],
+      "weak": [
+        "資料逾期一律相同處置"
+      ],
+      "sources": [
+        {
+          "title": "金融機構應落實以風險為基礎執行確認客戶身分及持續審查",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL003304",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "EDD 觸發與執行步驟演練",
+          "kind": "walkthrough",
+          "target": "練習判斷何時需要啟動 EDD 以及具體要多做哪些查核",
+          "dose": "用 labs/kyc_risk_rating.sql 產出的 risk_score 與 kyc_review_due，挑出應立即啟動 EDD 的客戶，為每位列出至少兩項此案例應追加的查證項目。",
+          "title": "How to Perform Enhanced Due Diligence (EDD) in 2026",
+          "channel": "AML Insider",
+          "url": "https://www.youtube.com/watch?v=sekRKT0NYTc",
+          "duration": "7:18"
+        },
+        {
+          "name": "覆核逾期未分級處置案例",
+          "kind": "failure",
+          "target": "理解覆核與監控長期未落實會如何被放大成系統性洗錢缺口",
+          "dose": "針對 kyc_review_due 已逾期名單，設計一個依風險分級（而非一律凍結）的處置流程，並寫下每個層級的處置理由。",
+          "title": "TD Bank fined $3B by US authorities in money-laundering case",
+          "channel": "Global News",
+          "url": "https://www.youtube.com/watch?v=SzzrmVeXeZg",
+          "duration": "3:52"
+        }
+      ],
+      "lesson": {
+        "title": "Understanding the importance of Enhanced Due Diligence as part of the AML Program | AML UAE",
+        "channel": "AML UAE",
+        "url": "https://www.youtube.com/watch?v=5FuFSHC0ils",
+        "duration": "4:29",
+        "why": "說明 EDD 何時針對高風險客戶啟動、要多做哪些查核，呼應本單元「逾期不是一律凍結、要按風險分級處置」的決策重點。"
+      }
+    }
+  ]
+}

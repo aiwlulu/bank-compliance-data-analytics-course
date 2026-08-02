@@ -1,4 +1,108 @@
-{"chapter":"CH6","title":"AML 交易監控與預警調查","units":[
-  {"id":"ch6-u1","name":"交易監控情境與參數設計","type":"case-study","summary":"從洗錢風險態樣、客戶背景與行為基準設計可說明的監控情境。","decision":"門檻來自風險與資料分析，不可把教學數值誤當法定門檻。","ai_boundary":"AI 可把已核准邏輯轉成 SQL，不能自行決定疑似交易申報或調整正式參數。","assessment":"完成 AML 作品一：設計兩個監控情境，列出目的、對象、觀察窗、參數、排除規則與 alert 理由；回測合成資料並比較三組參數的案件量與命中差異。","tight":["風險態樣到規則的可追溯性"],"weak":["只用單筆金額門檻"],"sources":[{"title":"金融機構防制洗錢辦法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=GL002155&media=print","checked":"2026-08-02"}],"drills":[]},
-  {"id":"ch6-u2","name":"Alert triage、誤報與漏報","type":"case-study","summary":"以一致的調查步驟、證據與結果碼管理 alert，而非只壓低案件量。","decision":"降低誤報不能犧牲未知的漏報風險；調整前要先看代表性樣本與控制缺口。","ai_boundary":"AI 可摘要合成案件與產生測試樣本，不能自動關閉真實 alert 或撰寫未經覆核的申報內容。","assessment":"對至少二十筆合成 alert 完成 triage，記錄查核步驟、證據、結果與升級原因；分析誤報來源並提出一項參數調整，同時說明可能增加的漏報風險。","tight":["案件理由與決策留痕"],"weak":["只以關案率評估成效"],"sources":[{"title":"FATF Risk-Based Approach for the Banking Sector","url":"https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Risk-based-approach-banking-sector.html","checked":"2026-08-02"}],"drills":[]}
-]}
+{
+  "chapter": "CH6",
+  "title": "AML 交易監控與預警調查",
+  "units": [
+    {
+      "id": "ch6-u1",
+      "name": "交易監控情境與參數設計",
+      "type": "case-study",
+      "summary": "從洗錢風險態樣、客戶背景與行為基準設計可說明的監控情境。",
+      "decision": "門檻來自風險與資料分析，不可把教學數值誤當法定門檻。",
+      "ai_boundary": "AI 可把已核准邏輯轉成 SQL，不能自行決定疑似交易申報或調整正式參數。",
+      "assessment": "完成 AML 作品一：設計兩個監控情境，列出目的、對象、觀察窗、參數、排除規則與 alert 理由；回測合成資料並比較三組參數的案件量與命中差異。",
+      "tight": [
+        "風險態樣到規則的可追溯性"
+      ],
+      "weak": [
+        "只用單筆金額門檻"
+      ],
+      "sources": [
+        {
+          "title": "金融機構防制洗錢辦法",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL002155&media=print",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "門檻調校與回測策略",
+          "kind": "principle",
+          "target": "練習用資料而非直覺調整監控參數，並理解調整對案件量的影響",
+          "dose": "看完後對 labs/aml_monitoring.sql 的 :amount_threshold 與 :count_threshold 分別設三組數值重新查詢，記錄每組的命中筆數與 cross_border_count 分布，說明選擇依據。",
+          "title": "Strategies to Reduce AML Transaction Monitoring False Positives",
+          "channel": "Gain Skills Business Media Pvt Ltd.",
+          "url": "https://www.youtube.com/watch?v=1bQexTGPxtU",
+          "duration": "33:46"
+        },
+        {
+          "name": "Danske Bank 監控失靈案例",
+          "kind": "failure",
+          "target": "理解監控情境設計缺失如何讓大規模洗錢長期未被偵測",
+          "dose": "觀看後列出 Danske Bank Estonia 分行當時可能缺少哪些監控情境（如跨境高風險走廊、非居民空殼公司），並對照 aml_monitoring.sql 的 cross_border_count 欄位提出一個補強規則草案。",
+          "title": "How Danske Bank's Estonia branch became a pipeline for dirty money",
+          "channel": "Financial Times",
+          "url": "https://www.youtube.com/watch?v=XYb5UUopLrA",
+          "duration": "2:36"
+        }
+      ],
+      "lesson": {
+        "title": "Transaction Monitoring Explained: Scenarios & Thresholds Management in AML",
+        "channel": "Tookitaki",
+        "url": "https://www.youtube.com/watch?v=ibQ4dPUOd1M",
+        "duration": "19:20",
+        "why": "直接說明監控情境如何從風險態樣拆解成參數與門檻，呼應本單元「門檻來自風險與資料分析」的決策重點。"
+      }
+    },
+    {
+      "id": "ch6-u2",
+      "name": "Alert triage、誤報與漏報",
+      "type": "case-study",
+      "summary": "以一致的調查步驟、證據與結果碼管理 alert，而非只壓低案件量。",
+      "decision": "降低誤報不能犧牲未知的漏報風險；調整前要先看代表性樣本與控制缺口。",
+      "ai_boundary": "AI 可摘要合成案件與產生測試樣本，不能自動關閉真實 alert 或撰寫未經覆核的申報內容。",
+      "assessment": "對至少二十筆合成 alert 完成 triage，記錄查核步驟、證據、結果與升級原因；分析誤報來源並提出一項參數調整，同時說明可能增加的漏報風險。",
+      "tight": [
+        "案件理由與決策留痕"
+      ],
+      "weak": [
+        "只以關案率評估成效"
+      ],
+      "sources": [
+        {
+          "title": "FATF Risk-Based Approach for the Banking Sector",
+          "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Risk-based-approach-banking-sector.html",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "調查證據到結果碼的落地",
+          "kind": "walkthrough",
+          "target": "練習把 alert 調查步驟收斂成一致的證據與結果碼，而非只看關案率",
+          "dose": "觀看英國國家犯罪局說明 SAR 如何被使用後，為 labs/aml_monitoring.sql 產出的每筆 alert_reason='parameterised_training_scenario' 案件，設計一組結果碼（如 escalate/close-fp/close-fn-risk）與必要證據欄位，對至少 20 筆合成 alert 完成分類。",
+          "title": "How we use SARs (Suspicious Activity Reports)",
+          "channel": "National Crime Agency",
+          "url": "https://www.youtube.com/watch?v=TC5qYx77De8",
+          "duration": "4:29"
+        },
+        {
+          "name": "TD Bank 未即時處理警示案例",
+          "kind": "failure",
+          "target": "理解案件量壓力下犧牲調查品質會造成的漏報後果",
+          "dose": "觀看後寫下 TD Bank 案例中哪些跡象顯示「壓低案件量」優先於「品質管控」，並提出一項可加入 triage 流程的控制點來偵測類似風險。",
+          "title": "TD Bank fined $3B by US authorities in money-laundering case",
+          "channel": "Global News",
+          "url": "https://www.youtube.com/watch?v=SzzrmVeXeZg",
+          "duration": "3:52"
+        }
+      ],
+      "lesson": {
+        "title": "Do You Know The False Negative and False Positive Meaning ?",
+        "channel": "FinCrime Agent",
+        "url": "https://www.youtube.com/watch?v=GHCCIuYGzpQ",
+        "duration": "11:26",
+        "why": "釐清誤報與漏報的定義差異，對應本單元「降低誤報不能犧牲未知的漏報風險」的核心判斷。"
+      }
+    }
+  ]
+}

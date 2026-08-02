@@ -1,4 +1,108 @@
-{"chapter":"CH2","title":"銀行資料、隱私與分析治理","units":[
-  {"id":"ch2-u1","name":"客戶、帳戶、交易與案件資料模型","type":"foundation","summary":"理解主檔、交易事件、名單版本、alert 與調查案件的關聯與時間性。","decision":"先定義觀察單位與時間點，避免把今天的客戶資料錯套到歷史交易。","ai_boundary":"AI 可協助畫模型與產生合成資料，不得在未授權情況下接觸真實客戶資料。","assessment":"畫出客戶、實質受益人、帳戶、交易、名單、alert 與 case 的關聯，為每張表標示主鍵、時間欄位、資料擁有者、更新頻率與兩項品質控制。","tight":["時間一致性與資料血緣"],"weak":["只靠姓名連接不同來源"],"sources":[{"title":"金融機構防制洗錢辦法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=GL002155","checked":"2026-08-02"}],"drills":[]},
-  {"id":"ch2-u2","name":"個資、最小使用與合成資料","type":"design","summary":"用目的限制、最小欄位、權限、遮罩與保存期限管理分析資料。","decision":"若作品集不需真實資料，就一律使用可公開的合成資料。","ai_boundary":"AI 生成的資料仍要檢查是否意外重現真實紀錄或造成不合理偏差。","assessment":"替作品集資料做一份資料保護評估，逐欄說明必要性、敏感度、遮罩方式、保存期限、存取角色與刪除方法，並證明資料均為合成且不可回推真人。","tight":["目的限制與資料最小化"],"weak":["以去掉姓名就當作完整匿名"],"sources":[{"title":"個人資料保護法","url":"https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021","checked":"2026-08-02"}],"drills":[]}
-]}
+{
+  "chapter": "CH2",
+  "title": "銀行資料、隱私與分析治理",
+  "units": [
+    {
+      "id": "ch2-u1",
+      "name": "客戶、帳戶、交易與案件資料模型",
+      "type": "foundation",
+      "summary": "理解主檔、交易事件、名單版本、alert 與調查案件的關聯與時間性。",
+      "decision": "先定義觀察單位與時間點，避免把今天的客戶資料錯套到歷史交易。",
+      "ai_boundary": "AI 可協助畫模型與產生合成資料，不得在未授權情況下接觸真實客戶資料。",
+      "assessment": "畫出客戶、實質受益人、帳戶、交易、名單、alert 與 case 的關聯，為每張表標示主鍵、時間欄位、資料擁有者、更新頻率與兩項品質控制。",
+      "tight": [
+        "時間一致性與資料血緣"
+      ],
+      "weak": [
+        "只靠姓名連接不同來源"
+      ],
+      "sources": [
+        {
+          "title": "金融機構防制洗錢辦法",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL002155",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "客戶帳戶交易的實體關聯設計",
+          "kind": "principle",
+          "target": "練習畫出客戶、帳戶、交易、名單、alert 與 case 之間的關聯與基數",
+          "dose": "畫出本單元 ERD，標示每張表的主鍵、外鍵與時間欄位，並指出哪個關聯最容易因主鍵設計錯誤造成重複計算。",
+          "title": "Entity Relationship Diagram (ERD) Tutorial - Part 1",
+          "channel": "Lucid Software",
+          "url": "https://www.youtube.com/watch?v=xsg9BDiwiJE",
+          "duration": "6:10"
+        },
+        {
+          "name": "名單版本的時間點正確性演練",
+          "kind": "walkthrough",
+          "target": "練習實作 SCD Type 2，確保用歷史名單版本比對歷史交易",
+          "dose": "為一份會隨時間更新的名單資料加上生效日/失效日欄位，寫出查詢邏輯確保查某月的交易時抓到的是「當時」而非「現在」的名單版本。",
+          "title": "Introduction to SLOWLY CHANGING DIMENSIONS explained with examples",
+          "channel": "BI with Mina",
+          "url": "https://www.youtube.com/watch?v=ErV6HZykDzE",
+          "duration": "6:16"
+        }
+      ],
+      "lesson": {
+        "title": "Slowly Changing Dimensions (SCD)  | Types 0, 1, 2, 3, 4 Explained with Real Examples",
+        "channel": "SleekData",
+        "url": "https://www.youtube.com/watch?v=1JswR_4XUdU",
+        "duration": "6:46",
+        "why": "示範主檔資料如何隨時間變化並保留歷史版本，呼應「先定義觀察單位與時間點，避免把今天的客戶資料錯套到歷史交易」的判斷重點。"
+      }
+    },
+    {
+      "id": "ch2-u2",
+      "name": "個資、最小使用與合成資料",
+      "type": "design",
+      "summary": "用目的限制、最小欄位、權限、遮罩與保存期限管理分析資料。",
+      "decision": "若作品集不需真實資料，就一律使用可公開的合成資料。",
+      "ai_boundary": "AI 生成的資料仍要檢查是否意外重現真實紀錄或造成不合理偏差。",
+      "assessment": "替作品集資料做一份資料保護評估，逐欄說明必要性、敏感度、遮罩方式、保存期限、存取角色與刪除方法，並證明資料均為合成且不可回推真人。",
+      "tight": [
+        "目的限制與資料最小化"
+      ],
+      "weak": [
+        "以去掉姓名就當作完整匿名"
+      ],
+      "sources": [
+        {
+          "title": "個人資料保護法",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "合成資料產生工具實作",
+          "kind": "walkthrough",
+          "target": "練習用工具產生具備真實統計特性但不可回推真人的測試資料",
+          "dose": "為本課程作品集挑一張資料表，列出必要欄位與敏感度，並用合成資料工具（如 Faker/SDV）產生等量測試資料，確認無法對應回任何真人。",
+          "title": "Synthetic Data Generation Tutorial | Enterprise Test Data",
+          "channel": "Curiosity Software",
+          "url": "https://www.youtube.com/watch?v=vJ9zr8Nwp_Y",
+          "duration": "11:44"
+        },
+        {
+          "name": "個資外洩的真實代價案例",
+          "kind": "failure",
+          "target": "理解未落實資料最小化與存取控制造成的大規模個資外洩後果",
+          "dose": "看完後列出 Equifax 事件中若落實資料最小化、遮罩與存取分級，可能可以降低衝擊的三個環節。",
+          "title": "Breakdown of the Equifax Data Breach (One of the biggest data breaches in history)",
+          "channel": "Heimdal®",
+          "url": "https://www.youtube.com/watch?v=co0OMncL8VY",
+          "duration": "5:45"
+        }
+      ],
+      "lesson": {
+        "title": "Data Protection ExPLAINed #2 - Data Minimisation and Purpose Limitation",
+        "channel": "European Data Protection Supervisor",
+        "url": "https://www.youtube.com/watch?v=6gteQEZ-IZY",
+        "duration": "2:09",
+        "why": "由歐盟資料保護監察機關說明資料最小化與目的限制的核心原則，呼應「用目的限制、最小欄位…管理分析資料」的判斷重點。"
+      }
+    }
+  ]
+}

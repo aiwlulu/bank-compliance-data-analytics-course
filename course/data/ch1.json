@@ -1,4 +1,113 @@
-{"chapter":"CH1","title":"臺灣銀行法遵與國際框架","units":[
-  {"id":"ch1-u1","name":"法遵職能、三道防線與責任邊界","type":"foundation","summary":"分清董事會、管理階層、業務、法遵、風險與內部稽核的責任。","decision":"分析結果由誰擁有、誰挑戰、誰核准，必須在指標上線前說清楚。","ai_boundary":"AI 可整理責任矩陣初稿，不能替機構決定治理架構或核准責任。","assessment":"為交易監控情境畫出 RACI，標出規則設計、資料品質、alert 調查、申報判斷、獨立驗證與缺失追蹤的負責者，並說明兩個利益衝突風險。","tight":["責任與獨立性"],"weak":["把法遵當成所有控制的唯一負責者"],"sources":[{"title":"Implementation of the compliance principles","url":"https://www.bis.org/publ/bcbs142.htm","checked":"2026-08-02"}],"drills":[]},
-  {"id":"ch1-u2","name":"臺灣規範與 FATF 風險基礎方法","type":"compare","summary":"由法規義務、機構風險評估與客戶情境共同決定控制強度。","decision":"高風險不等於拒絕往來；要選擇與風險相稱、可說明的強化措施。","ai_boundary":"AI 可比較公開框架，不能判定特定客戶是否符合法定申報或終止往來條件。","assessment":"比較臺灣洗錢防制規範與 FATF 風險基礎方法，建立義務、風險因子、控制措施、證據與覆核頻率對照表，另列出三項不可直接硬編碼的判斷。","tight":["風險相稱"],"weak":["所有高風險客戶使用同一處置"],"sources":[{"title":"洗錢防制法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=FL006664","checked":"2026-08-02"},{"title":"FATF Risk-Based Approach for the Banking Sector","url":"https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Risk-based-approach-banking-sector.html","checked":"2026-08-02"}],"drills":[]}
-]}
+{
+  "chapter": "CH1",
+  "title": "臺灣銀行法遵與國際框架",
+  "units": [
+    {
+      "id": "ch1-u1",
+      "name": "法遵職能、三道防線與責任邊界",
+      "type": "foundation",
+      "summary": "分清董事會、管理階層、業務、法遵、風險與內部稽核的責任。",
+      "decision": "分析結果由誰擁有、誰挑戰、誰核准，必須在指標上線前說清楚。",
+      "ai_boundary": "AI 可整理責任矩陣初稿，不能替機構決定治理架構或核准責任。",
+      "assessment": "為交易監控情境畫出 RACI，標出規則設計、資料品質、alert 調查、申報判斷、獨立驗證與缺失追蹤的負責者，並說明兩個利益衝突風險。",
+      "tight": [
+        "責任與獨立性"
+      ],
+      "weak": [
+        "把法遵當成所有控制的唯一負責者"
+      ],
+      "sources": [
+        {
+          "title": "Implementation of the compliance principles",
+          "url": "https://www.bis.org/publ/bcbs142.htm",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "三道防線在AML場域的實際分工",
+          "kind": "walkthrough",
+          "target": "把三道防線的抽象角色對應到實際的AML職能配置",
+          "dose": "畫出你所屬（或假設）機構的三道防線圖，標出業務、法遵/風控、稽核各自擁有哪些指標與覆核權責。",
+          "title": "What are the 3 LOD in AML?",
+          "channel": "FinCrime Agent",
+          "url": "https://www.youtube.com/watch?v=GTfMnf1XcnU",
+          "duration": "7:20"
+        },
+        {
+          "name": "第一線與第二線防線同時失守的真實案例",
+          "kind": "failure",
+          "target": "理解當業務端誘因凌駕控制、覆核未能升級警訊時會發生什麼",
+          "dose": "看完後寫下富國銀行假帳戶案中哪一道防線最先失守、又是什麼決策讓警訊未被升級處理。",
+          "title": "The Wells Fargo Fake Account Scandal Explained",
+          "channel": "Wall Street Millennial",
+          "url": "https://www.youtube.com/watch?v=LE_krONrub4",
+          "duration": "11:02"
+        }
+      ],
+      "lesson": {
+        "title": "What is the Three Lines Model (Risk Management)?",
+        "channel": "Eye on Tech",
+        "url": "https://www.youtube.com/watch?v=CdntYuPbCy0",
+        "duration": "3:03",
+        "why": "清楚說明三道防線的角色分工與權責邊界，呼應「分析結果由誰擁有、誰挑戰、誰核准」必須在指標上線前說清楚的重點。"
+      }
+    },
+    {
+      "id": "ch1-u2",
+      "name": "臺灣規範與 FATF 風險基礎方法",
+      "type": "compare",
+      "summary": "由法規義務、機構風險評估與客戶情境共同決定控制強度。",
+      "decision": "高風險不等於拒絕往來；要選擇與風險相稱、可說明的強化措施。",
+      "ai_boundary": "AI 可比較公開框架，不能判定特定客戶是否符合法定申報或終止往來條件。",
+      "assessment": "比較臺灣洗錢防制規範與 FATF 風險基礎方法，建立義務、風險因子、控制措施、證據與覆核頻率對照表，另列出三項不可直接硬編碼的判斷。",
+      "tight": [
+        "風險相稱"
+      ],
+      "weak": [
+        "所有高風險客戶使用同一處置"
+      ],
+      "sources": [
+        {
+          "title": "洗錢防制法",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL006664",
+          "checked": "2026-08-02"
+        },
+        {
+          "title": "FATF Risk-Based Approach for the Banking Sector",
+          "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Risk-based-approach-banking-sector.html",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "去風險化的代價與抉擇",
+          "kind": "tradeoff",
+          "target": "權衡「一律拒絕高風險客戶」與「風險相稱的強化措施」兩種做法的成本",
+          "dose": "針對一個高風險匯款走廊情境，寫下若選擇全面拒絕往來 vs. 強化盡職調查，各自對客戶與機構造成的影響。",
+          "title": "Navigating the Decline: How AML De-Risking Is Reshaping Correspondent Banki",
+          "channel": "AML Watcher",
+          "url": "https://www.youtube.com/watch?v=Chj8c3jjywA",
+          "duration": "1:00:28"
+        },
+        {
+          "name": "風險基礎方法形同虛設的真實案例",
+          "kind": "failure",
+          "target": "認識機構已將分行評估為高風險、卻未依風險基礎方法採取相稱強化措施的後果",
+          "dose": "看完後寫下 Danske Bank 愛沙尼亞分行案例中哪個風險評估結論被「淡化」，若確實依風險基礎方法本應採取的強化措施是什麼。",
+          "title": "Danske Bank: Europe's largest money laundering scandal",
+          "channel": "Quest Means Business",
+          "url": "https://www.youtube.com/watch?v=2KnR0lOH1dk",
+          "duration": "4:46"
+        }
+      ],
+      "lesson": {
+        "title": "FATF Recommendation 1 Explained | Risk-Based Approach & National Risk Assessments Explained",
+        "channel": "The Global Business Channel",
+        "url": "https://www.youtube.com/watch?v=lspX0GlFrVo",
+        "duration": "26:44",
+        "why": "直接解析FATF建議一與風險基礎方法的核心邏輯，呼應「由法規義務、機構風險評估與客戶情境共同決定控制強度」的判斷。"
+      }
+    }
+  ]
+}

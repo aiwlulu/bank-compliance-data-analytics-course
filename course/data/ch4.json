@@ -1,4 +1,108 @@
-{"chapter":"CH4","title":"SQL 法遵查詢與監控指標","units":[
-  {"id":"ch4-u1","name":"用最少 SQL 回答法遵問題","type":"foundation","summary":"只學篩選、彙總、連接、條件判斷與視窗函數等案例所需語法。","decision":"先寫期待輸出與手算樣本，再請 AI 草擬 SQL。","ai_boundary":"AI 產生的查詢必須檢查 join 膨脹、NULL、時間邊界、幣別與重複資料。","assessment":"使用合成交易資料建立每日客戶彙總，輸出交易筆數、金額、交易對手數與跨境占比；以五位客戶手算結果驗證，並記錄兩種可能造成重複計算的連接方式。","tight":["先定義資料粒度"],"weak":["查詢能跑就當成正確"],"sources":[{"title":"金融機構防制洗錢辦法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=GL002155","checked":"2026-08-02"}],"drills":[]},
-  {"id":"ch4-u2","name":"指標口徑、趨勢與例外佇列","type":"case-study","summary":"區分存量、流量、比率與處理時效，讓指標真正支持行動。","decision":"每個指標都要有擁有者、門檻理由與超標後的處置。","ai_boundary":"AI 可協助產生查詢與測試，不能憑空設定法定或機構門檻。","assessment":"定義五個 alert 管理指標，寫出分子、分母、資料截止時間、排除項目、負責人與行動門檻；用 SQL 產生結果並測試零分母、跨月案件與重開案件。","tight":["口徑與行動綁定"],"weak":["只追求單一命中率"],"sources":[{"title":"銀行業防制洗錢及打擊資恐內部控制與稽核制度實施辦法","url":"https://law.fsc.gov.tw/LawContentSearch.aspx?id=GL002562","checked":"2026-08-02"}],"drills":[]}
-]}
+{
+  "chapter": "CH4",
+  "title": "SQL 法遵查詢與監控指標",
+  "units": [
+    {
+      "id": "ch4-u1",
+      "name": "用最少 SQL 回答法遵問題",
+      "type": "foundation",
+      "summary": "從 SELECT、WHERE 與 ORDER BY 開始，再用 COUNT、SUM、GROUP BY 與 JOIN 完成案例；進階拆解技巧延後到有需要時再學。",
+      "decision": "先寫期待輸出與手算樣本，再請 AI 草擬 SQL。",
+      "ai_boundary": "AI 產生的查詢必須檢查 join 膨脹、NULL、時間邊界、幣別與重複資料。",
+      "assessment": "先用 SELECT 與 WHERE 篩出指定日期區間的合成交易，再用 COUNT、SUM 與 GROUP BY 建立每日客戶彙總，輸出交易筆數、金額與跨境筆數；以五位客戶手算結果驗證。完成基本查詢後，才用一個 JOIN 加入客戶風險等級，並比較連接前後筆數。",
+      "tight": [
+        "先定義資料粒度"
+      ],
+      "weak": [
+        "查詢能跑就當成正確"
+      ],
+      "sources": [
+        {
+          "title": "金融機構防制洗錢辦法",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL002155",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "SELECT 與 WHERE 篩選演練",
+          "kind": "walkthrough",
+          "target": "先看懂一張表，再用欄位、日期與金額條件縮小資料範圍",
+          "dose": "對 synthetic_transactions 先 SELECT 五個指定欄位，再用 WHERE 限定日期區間與最低金額，最後用 ORDER BY amount_twd DESC 排序；逐步執行每一版並記錄列數如何改變。",
+          "title": "SQL Basics Tutorial For Beginners | Where Statement | 3/4",
+          "channel": "Alex The Analyst",
+          "url": "https://www.youtube.com/watch?v=A9TOuDZTPDU",
+          "duration": "9:51"
+        },
+        {
+          "name": "JOIN 膨脹除錯演練",
+          "kind": "walkthrough",
+          "target": "辨識並修正因一對多連接造成的重複列",
+          "dose": "將 synthetic_transactions 與客戶維度表連接前後分別 COUNT(*)；若連接後列數增加，找出造成一對多關係的欄位，並在彙總前先行去重再套用 aml_monitoring.sql 的邏輯。",
+          "title": "SQL Joins Explained: How to Avoid the Silent Bugs That Ruin Data",
+          "channel": "The Data and AI Guy",
+          "url": "https://www.youtube.com/watch?v=1AO2UivgEz8",
+          "duration": "11:46"
+        }
+      ],
+      "lesson": {
+        "title": "SQL Tutorial for Beginners",
+        "channel": "Kevin Stratvert",
+        "url": "https://www.youtube.com/watch?v=h0nxCDiD-zg",
+        "duration": "44:09",
+        "why": "從資料表與欄位概念開始，依序示範 SELECT、WHERE、JOIN、ORDER BY、SUM、COUNT 與 GROUP BY；不要求程式背景，適合作為第一次接觸 SQL 的完整入口。"
+      }
+    },
+    {
+      "id": "ch4-u2",
+      "name": "指標口徑、趨勢與例外佇列",
+      "type": "case-study",
+      "summary": "區分存量、流量、比率與處理時效，讓指標真正支持行動。",
+      "decision": "每個指標都要有擁有者、門檻理由與超標後的處置。",
+      "ai_boundary": "AI 可協助產生查詢與測試，不能憑空設定法定或機構門檻。",
+      "assessment": "定義五個 alert 管理指標，寫出分子、分母、資料截止時間、排除項目、負責人與行動門檻；用 SQL 產生結果並測試零分母、跨月案件與重開案件。",
+      "tight": [
+        "口徑與行動綁定"
+      ],
+      "weak": [
+        "只追求單一命中率"
+      ],
+      "sources": [
+        {
+          "title": "銀行業防制洗錢及打擊資恐內部控制與稽核制度實施辦法",
+          "url": "https://law.fsc.gov.tw/LawContentSearch.aspx?id=GL002562",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "零分母保護演練",
+          "kind": "principle",
+          "target": "在計算命中率等比率指標時避免除以零造成錯誤或誤導",
+          "dose": "修改 hit rate = 確認件數/總告警數 的查詢，加入 NULLIF(total_alerts,0)，並用一天零告警的合成資料驗證輸出為 NULL 而非報錯或被誤植為 0。",
+          "title": "SQL Tutorial | How to Avoid a Divide By Zero Error in SQL | NULLIF",
+          "channel": "Learn at Knowstar",
+          "url": "https://www.youtube.com/watch?v=cYLm__SkCiQ",
+          "duration": "5:49"
+        },
+        {
+          "name": "月界趨勢計算演練",
+          "kind": "walkthrough",
+          "target": "正確處理跨月與月初月末邊界，避免趨勢指標被邊界誤差扭曲",
+          "dose": "以 aml_monitoring.sql 為基礎，用 DATE_TRUNC('month', transaction_date) 分桶並以 LAG() 計算逐月 alert 數變化，刻意放入月底最後一筆交易確認歸月正確。",
+          "title": "SQL Project for Beginners | Monthly Sales Trends & MoM Growth Analysis using Window Functions",
+          "channel": "DataSync Academy",
+          "url": "https://www.youtube.com/watch?v=VpH7Va5MTRc",
+          "duration": "13:20"
+        }
+      ],
+      "lesson": {
+        "title": "Calculating Running Totals in SQL | Cumulative, Average & Partitions",
+        "channel": "Matador Software",
+        "url": "https://www.youtube.com/watch?v=3nekeG68kk8",
+        "duration": "4:59",
+        "why": "示範用視窗函數計算累計與移動平均，是呈現指標趨勢、避免只看單日數字誤判超標的核心技巧。"
+      }
+    }
+  ]
+}

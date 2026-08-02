@@ -1,4 +1,108 @@
-{"chapter":"CH3","title":"Excel 資料品質與控制檢核","units":[
-  {"id":"ch3-u1","name":"資料品質剖析與勾稽","type":"case-study","summary":"用樞紐分析、條件格式與簡單公式找出缺值、重複、異常值與總數差異。","decision":"品質異常會不會改變法遵決策，比單純追求零缺值更重要。","ai_boundary":"AI 可建議公式，但必須用已知小樣本驗證結果，不能只看公式語法正確。","assessment":"對合成客戶資料完成欄位完整率、唯一性、有效值域、日期合理性與跨表勾稽，建立問題清單並依可能造成的誤報、漏報與報表錯誤排優先順序。","tight":["以決策影響排序"],"weak":["只報缺值百分比"],"sources":[{"title":"金融機構防制洗錢辦法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=GL002155","checked":"2026-08-02"}],"drills":[]},
-  {"id":"ch3-u2","name":"可覆核的 Excel 控制底稿","type":"design","summary":"把輸入、轉換、例外、覆核與輸出分區，讓其他人能重做同一結果。","decision":"若步驟無法由另一位覆核者重現，就不能作為可靠控制證據。","ai_boundary":"AI 可產生公式說明與測試案例，最終底稿仍需人工驗算與版本留存。","assessment":"建立一份 KYC 到期覆核底稿，分開原始資料、參數、計算與例外清單，加入筆數與金額勾稽、公式保護、更新日期、製作者與覆核者欄位。","tight":["輸入與輸出勾稽"],"weak":["直接覆寫原始資料"],"sources":[{"title":"金融控股公司及銀行業內部控制及稽核制度實施辦法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=FL049894&media=print","checked":"2026-08-02"}],"drills":[]}
-]}
+{
+  "chapter": "CH3",
+  "title": "Excel 資料品質與控制檢核",
+  "units": [
+    {
+      "id": "ch3-u1",
+      "name": "資料品質剖析與勾稽",
+      "type": "case-study",
+      "summary": "用樞紐分析、條件格式與簡單公式找出缺值、重複、異常值與總數差異。",
+      "decision": "品質異常會不會改變法遵決策，比單純追求零缺值更重要。",
+      "ai_boundary": "AI 可建議公式，但必須用已知小樣本驗證結果，不能只看公式語法正確。",
+      "assessment": "對合成客戶資料完成欄位完整率、唯一性、有效值域、日期合理性與跨表勾稽，建立問題清單並依可能造成的誤報、漏報與報表錯誤排優先順序。",
+      "tight": [
+        "以決策影響排序"
+      ],
+      "weak": [
+        "只報缺值百分比"
+      ],
+      "sources": [
+        {
+          "title": "金融機構防制洗錢辦法",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL002155",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "Power Query 重複值偵測演練",
+          "kind": "walkthrough",
+          "target": "練習用 Power Query 而非手動公式找出跨表重複值，處理更大量資料",
+          "dose": "把合成客戶資料載入 Power Query，套用影片手法標記重複的客戶識別欄位，並統計重複筆數對客戶總數的影響比例。",
+          "title": "Identify Duplicate Values in a Table with Power Query",
+          "channel": "Doug Hong",
+          "url": "https://www.youtube.com/watch?v=0T6zLiWhjvk",
+          "duration": "10:14"
+        },
+        {
+          "name": "條件格式標示交易異常值",
+          "kind": "walkthrough",
+          "target": "練習用標準差條件格式找出交易金額的統計異常值",
+          "dose": "對合成交易金額欄位套用影片的條件格式公式，標示出偏離平均兩個標準差以上的交易，並排序依可能影響法遵決策的程度。",
+          "title": "Highlight Outliers With Conditional Formatting For Values Above or Below a Given Standard Deviation",
+          "channel": "Brandon's Excel Tutorials",
+          "url": "https://www.youtube.com/watch?v=gojMcILTwhg",
+          "duration": "2:13"
+        }
+      ],
+      "lesson": {
+        "title": "How to Find Duplicates in Excel Fast and Fix Them! (PivotTables and COUNTIFS Trick)",
+        "channel": "Sharon Smith",
+        "url": "https://www.youtube.com/watch?v=5N8DgObMmeI",
+        "duration": "4:57",
+        "why": "示範用樞紐分析與 COUNTIFS 找出重複值，呼應「用樞紐分析、條件格式與簡單公式找出缺值、重複、異常值」的實作重點。"
+      }
+    },
+    {
+      "id": "ch3-u2",
+      "name": "可覆核的 Excel 控制底稿",
+      "type": "design",
+      "summary": "把輸入、轉換、例外、覆核與輸出分區，讓其他人能重做同一結果。",
+      "decision": "若步驟無法由另一位覆核者重現，就不能作為可靠控制證據。",
+      "ai_boundary": "AI 可產生公式說明與測試案例，最終底稿仍需人工驗算與版本留存。",
+      "assessment": "建立一份 KYC 到期覆核底稿，分開原始資料、參數、計算與例外清單，加入筆數與金額勾稽、公式保護、更新日期、製作者與覆核者欄位。",
+      "tight": [
+        "輸入與輸出勾稽"
+      ],
+      "weak": [
+        "直接覆寫原始資料"
+      ],
+      "sources": [
+        {
+          "title": "金融控股公司及銀行業內部控制及稽核制度實施辦法",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL049894&media=print",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "輸入輸出勾稽演練",
+          "kind": "walkthrough",
+          "target": "練習用 XLOOKUP 把兩張表對齊、找出缺漏與差異",
+          "dose": "建立 KYC 到期名單與覆核結果兩張表，用 XLOOKUP 勾稽筆數與狀態，列出無法對應的例外並記錄原因。",
+          "title": "Excel Tutorial to Quickly Reconcile two sets of Data",
+          "channel": "TEKNISHA",
+          "url": "https://www.youtube.com/watch?v=T3nrEfQqgaI",
+          "duration": "4:36"
+        },
+        {
+          "name": "限制輸入避免覆寫原始資料",
+          "kind": "principle",
+          "target": "用資料驗證下拉選單限制人工輸入，避免覆蓋原始資料或誤植例外分類",
+          "dose": "為底稿的「例外分類」欄位建立資料驗證下拉選單（如：可接受/需升級/待覆核），並鎖定原始資料區塊避免覆核人員誤改。",
+          "title": "Excel Drop-Down Lists Made Easy: No More Data Validation Errors!",
+          "channel": "HowtoExcel.net",
+          "url": "https://www.youtube.com/watch?v=aMInrd67q9A",
+          "duration": "2:57"
+        }
+      ],
+      "lesson": {
+        "title": "Audit Workpaper Example Using Excel",
+        "channel": "Professor CPA",
+        "url": "https://www.youtube.com/watch?v=b4c47JDYXBo",
+        "duration": "12:41",
+        "why": "示範如何把原始資料、參數、計算與例外清單分區並附上覆核欄位，呼應「若步驟無法由另一位覆核者重現，就不能作為可靠控制證據」的判斷。"
+      }
+    }
+  ]
+}

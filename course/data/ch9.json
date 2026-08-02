@@ -1,4 +1,108 @@
-{"chapter":"CH9","title":"模型風險、成效驗證與 Capstone","units":[
-  {"id":"ch9-u1","name":"規則與模型的獨立驗證","type":"compare","summary":"從概念合理性、資料、實作、成效、穩定性與治理檢查分析工具。","decision":"複雜模型只有在可驗證的增益高於治理成本時才值得採用。","ai_boundary":"AI 可產生測試案例與比較指標，不能取代獨立驗證、模型核准與持續監控。","assessment":"選擇 KYC 分級或 AML 規則完成驗證報告，涵蓋資料代表性、邏輯重作、閾值敏感度、分群表現、穩定性、限制、缺失與改善追蹤。","tight":["獨立重作與持續監控"],"weak":["只看整體準確率"],"sources":[{"title":"Core Principles for effective banking supervision","url":"https://www.bis.org/bcbs/publ/d573.htm","checked":"2026-08-02"}],"drills":[]},
-  {"id":"ch9-u2","name":"Capstone：從問題到可覆核作品集","type":"case-study","summary":"把風險問題、合成資料、分析、控制與管理溝通串成完整案例。","decision":"好作品展示判斷、限制與驗證，不以程式碼長度或模型複雜度取勝。","ai_boundary":"AI 可擔任草稿與程式助理；學習者必須能逐項解釋資料、邏輯、結果與風險。","assessment":"完成一份端到端 Case Study：定義問題與利害關係人、建立合成資料、執行分析、驗證結果、呈現儀表板、記錄治理控制，並用五分鐘向法遵主管說明建議與限制。","tight":["可重現、可解釋、可覆核"],"weak":["只展示程式與漂亮圖表"],"sources":[{"title":"IAC20 Compliance functions","url":"https://www.bis.org/basel_consolidated_guidelines/chapter/IAC/20.htm","checked":"2026-08-02"}],"drills":[]}
-]}
+{
+  "chapter": "CH9",
+  "title": "模型風險、成效驗證與 Capstone",
+  "units": [
+    {
+      "id": "ch9-u1",
+      "name": "規則與模型的獨立驗證",
+      "type": "compare",
+      "summary": "從概念合理性、資料、實作、成效、穩定性與治理檢查分析工具。",
+      "decision": "複雜模型只有在可驗證的增益高於治理成本時才值得採用。",
+      "ai_boundary": "AI 可產生測試案例與比較指標，不能取代獨立驗證、模型核准與持續監控。",
+      "assessment": "選擇 KYC 分級或 AML 規則完成驗證報告，涵蓋資料代表性、邏輯重作、閾值敏感度、分群表現、穩定性、限制、缺失與改善追蹤。",
+      "tight": [
+        "獨立重作與持續監控"
+      ],
+      "weak": [
+        "只看整體準確率"
+      ],
+      "sources": [
+        {
+          "title": "Core Principles for effective banking supervision",
+          "url": "https://www.bis.org/bcbs/publ/d573.htm",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "模型驗證生命週期比對",
+          "kind": "principle",
+          "target": "建立驗證各階段（開發、驗證、監控）分工與治理檢查點的心智模型",
+          "dose": "選擇 KYC 分級或 AML 規則其中一項，依影片的生命週期階段列出對應驗證報告章節（資料代表性、邏輯重作、閾值敏感度、分群表現、穩定性），標出缺口與改善追蹤負責人。",
+          "title": "Model Risk Management Lifecycle Overview",
+          "channel": "MATLAB",
+          "url": "https://www.youtube.com/watch?v=4lLPeMC43ZY",
+          "duration": "5:13"
+        },
+        {
+          "name": "AML 監控模型驗證失靈案例",
+          "kind": "failure",
+          "target": "辨識監控/驗證缺口如何讓風險長期未被攔截",
+          "dose": "觀看後列出 TD Bank 案例中若有獨立驗證應攔下的三個徵兆（如監控規則覆蓋率不足、限額設計過寬、長期未更新的閾值），對照你的驗證報告，寫下你的 KYC/AML 規則遇到類似情境是否會被攔下。",
+          "title": "TD Bank fined $3B by US authorities in money-laundering case",
+          "channel": "Global News",
+          "url": "https://www.youtube.com/watch?v=SzzrmVeXeZg",
+          "duration": "3:52"
+        }
+      ],
+      "lesson": {
+        "title": "Model Risk Management Framework",
+        "channel": "Yields io",
+        "url": "https://www.youtube.com/watch?v=doogqW_Ene8",
+        "duration": "3:09",
+        "why": "完整說明模型盤點、治理框架與驗證框架三大支柱，對應獨立驗證需涵蓋概念合理性、資料、實作、成效與治理檢查的要求。"
+      }
+    },
+    {
+      "id": "ch9-u2",
+      "name": "Capstone：從問題到可覆核作品集",
+      "type": "case-study",
+      "summary": "把風險問題、合成資料、分析、控制與管理溝通串成完整案例。",
+      "decision": "好作品展示判斷、限制與驗證，不以程式碼長度或模型複雜度取勝。",
+      "ai_boundary": "AI 可擔任草稿與程式助理；學習者必須能逐項解釋資料、邏輯、結果與風險。",
+      "assessment": "完成一份端到端 Case Study：定義問題與利害關係人、建立合成資料、執行分析、驗證結果、呈現儀表板、記錄治理控制，並用五分鐘向法遵主管說明建議與限制。",
+      "tight": [
+        "可重現、可解釋、可覆核"
+      ],
+      "weak": [
+        "只展示程式與漂亮圖表"
+      ],
+      "sources": [
+        {
+          "title": "IAC20 Compliance functions",
+          "url": "https://www.bis.org/basel_consolidated_guidelines/chapter/IAC/20.htm",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "非技術主管簡報演練",
+          "kind": "principle",
+          "target": "把分析結果轉譯成主管能理解、能決策的五分鐘敘事",
+          "dose": "用 portfolio/case-study-template.md 的結構，練習向法遵主管進行五分鐘口頭簡報，事先寫下三個關鍵發現、限制與建議行動，並請人計時與挑戰你的假設。",
+          "title": "How to present your data analysis findings to clients",
+          "channel": "Dr. Shorful",
+          "url": "https://www.youtube.com/watch?v=qt7AWjZpN5E",
+          "duration": "5:00"
+        },
+        {
+          "name": "可覆核作品集寫作結構",
+          "kind": "principle",
+          "target": "讓案例文件具備可重現、可解釋、可覆核的結構",
+          "dose": "依 portfolio/case-study-template.md 補齊問題定義、資料來源、分析方法、驗證步驟與治理限制五個段落，並比對影片建議調整段落順序與重點呈現。",
+          "title": "Create a Standout Project Write-Up | Data Analyst Insights",
+          "channel": "Christine Jiang",
+          "url": "https://www.youtube.com/watch?v=vgZuTpOj9fE",
+          "duration": "13:06"
+        }
+      ],
+      "lesson": {
+        "title": "Build a Data Analyst Portfolio in 9 Minutes (Full Tutorial)",
+        "channel": "Avery Smith | Data Analyst",
+        "url": "https://www.youtube.com/watch?v=0QqsQrt0f40",
+        "duration": "9:21",
+        "why": "濃縮說明作品集應該展示判斷與溝通重點而非工具堆疊，呼應 Capstone「不以程式碼長度或模型複雜度取勝」的評分重點。"
+      }
+    }
+  ]
+}

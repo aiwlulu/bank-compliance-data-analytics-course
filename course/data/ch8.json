@@ -1,4 +1,108 @@
-{"chapter":"CH8","title":"Power BI 法遵儀表板與報告","units":[
-  {"id":"ch8-u1","name":"管理階層真正需要的法遵指標","type":"case-study","summary":"以風險、積壓、處理時效、結果與資料品質構成一頁式管理視圖。","decision":"每張圖都必須回答一個可採取行動的問題，並揭露口徑與限制。","ai_boundary":"AI 可建議 DAX 與圖表，不能把視覺相關性寫成因果或違規結論。","assessment":"完成儀表板作品一：建立 alert 趨勢、積壓時效、處理結果與資料品質四類視圖；為每項指標寫出口徑、更新時間、擁有者、門檻與管理行動。","tight":["指標到行動"],"weak":["堆滿沒有決策用途的圖"],"sources":[{"title":"Compliance and the compliance function in banks","url":"https://www.bis.org/publ/bcbs113.htm","checked":"2026-08-02"}],"drills":[]},
-  {"id":"ch8-u2","name":"資料血緣、存取與報告敘事","type":"design","summary":"讓主管看得懂趨勢，也讓覆核者能追到來源、轉換與例外。","decision":"儀表板不能取代案件系統；敏感明細只提供給有需要且獲授權的角色。","ai_boundary":"AI 可協助改寫管理摘要，所有數字、因果語句與建議必須逐項對回資料。","assessment":"替儀表板建立資料血緣圖、角色權限表與更新失敗處理流程，再撰寫一頁管理摘要，明確區分事實、推論、限制與建議行動，最後請另一位覆核者追查兩項數字來源。","tight":["口徑、權限與可追溯"],"weak":["所有使用者都能下鑽客戶明細"],"sources":[{"title":"金融控股公司及銀行業內部控制及稽核制度實施辦法","url":"https://law.fsc.gov.tw/LawContent.aspx?id=FL049894&media=print","checked":"2026-08-02"}],"drills":[]}
-]}
+{
+  "chapter": "CH8",
+  "title": "Power BI 法遵儀表板與報告",
+  "units": [
+    {
+      "id": "ch8-u1",
+      "name": "管理階層真正需要的法遵指標",
+      "type": "case-study",
+      "summary": "以風險、積壓、處理時效、結果與資料品質構成一頁式管理視圖。",
+      "decision": "每張圖都必須回答一個可採取行動的問題，並揭露口徑與限制。",
+      "ai_boundary": "AI 可建議 DAX 與圖表，不能把視覺相關性寫成因果或違規結論。",
+      "assessment": "完成儀表板作品一：建立 alert 趨勢、積壓時效、處理結果與資料品質四類視圖；為每項指標寫出口徑、更新時間、擁有者、門檻與管理行動。",
+      "tight": [
+        "指標到行動"
+      ],
+      "weak": [
+        "堆滿沒有決策用途的圖"
+      ],
+      "sources": [
+        {
+          "title": "Compliance and the compliance function in banks",
+          "url": "https://www.bis.org/publ/bcbs113.htm",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "報告設計紀律檢查",
+          "kind": "principle",
+          "target": "辨識哪些視覺只是好看、哪些能支撐管理決策",
+          "dose": "對照 labs/power_bi_metrics.md 的四個看板區塊（本期概況、趨勢、積壓時效、結果與資料品質），逐張圖寫下它回答的管理問題；若寫不出行動或門檻，依影片建議直接移除或合併該圖。",
+          "title": "5 IDEAS to take Power BI reports to the NEXT LEVEL",
+          "channel": "Guy in a Cube",
+          "url": "https://www.youtube.com/watch?v=k9LGRfREuIk",
+          "duration": "9:48"
+        },
+        {
+          "name": "積壓案件時效可視化演練",
+          "kind": "walkthrough",
+          "target": "用 DAX 建立案件天數分箱與逾期比例的實作能力",
+          "dose": "依 labs/power_bi_metrics.md 建立「已結案件平均處理天數」與「升級案件占比」後，比照影片手法新增天數分箱欄位（如 0-5、6-10、11+ 天），做出積壓時效分佈圖並標註超標門檻與擁有者。",
+          "title": "Ageing Analysis PowerBI using DAX",
+          "channel": "Vijay Perepa",
+          "url": "https://www.youtube.com/watch?v=3bV9BfB3_Oc",
+          "duration": "16:15"
+        }
+      ],
+      "lesson": {
+        "title": "Power BI - Business Performance KPI Dashboard | Tutorial | DAX | Visualization | Design",
+        "channel": "Abhishek Agarrwal",
+        "url": "https://www.youtube.com/watch?v=pGotfqn6cQA",
+        "duration": "32:03",
+        "why": "示範如何從零建立含 DAX 量測與明確業務問題的 KPI 儀表板，呼應「每張圖都必須回答一個可採取行動的問題」的要求。"
+      }
+    },
+    {
+      "id": "ch8-u2",
+      "name": "資料血緣、存取與報告敘事",
+      "type": "design",
+      "summary": "讓主管看得懂趨勢，也讓覆核者能追到來源、轉換與例外。",
+      "decision": "儀表板不能取代案件系統；敏感明細只提供給有需要且獲授權的角色。",
+      "ai_boundary": "AI 可協助改寫管理摘要，所有數字、因果語句與建議必須逐項對回資料。",
+      "assessment": "替儀表板建立資料血緣圖、角色權限表與更新失敗處理流程，再撰寫一頁管理摘要，明確區分事實、推論、限制與建議行動，最後請另一位覆核者追查兩項數字來源。",
+      "tight": [
+        "口徑、權限與可追溯"
+      ],
+      "weak": [
+        "所有使用者都能下鑽客戶明細"
+      ],
+      "sources": [
+        {
+          "title": "金融控股公司及銀行業內部控制及稽核制度實施辦法",
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL049894&media=print",
+          "checked": "2026-08-02"
+        }
+      ],
+      "drills": [
+        {
+          "name": "角色權限與最小授權設定",
+          "kind": "walkthrough",
+          "target": "實作依角色限制列存取，避免所有使用者都能下鑽客戶明細",
+          "dose": "依 portfolio/compliance-dashboard/brief.md 的角色權限表，在測試資料集上設定至少兩種角色的 RLS 規則，並驗證未授權角色無法看到客戶明細列。",
+          "title": "How to Setup Row-Level Security (RLS) in Power BI",
+          "channel": "Guy in a Cube",
+          "url": "https://www.youtube.com/watch?v=MxU_FYSSnYU",
+          "duration": "5:04"
+        },
+        {
+          "name": "資料血緣追蹤實作",
+          "kind": "walkthrough",
+          "target": "從報告追溯回資料來源與轉換步驟，支援覆核者查核",
+          "dose": "在 Power BI Service 開啟 Lineage View，畫出本儀表板對應的資料血緣圖，並請另一位覆核者依此圖追查兩項數字的來源（呼應 brief.md 的驗證步驟）。",
+          "title": "Power BI Feature Focus: Lineage View in the Power BI Service",
+          "channel": "Professional Advantage Pty Ltd.",
+          "url": "https://www.youtube.com/watch?v=dY0LCzspH1U",
+          "duration": "6:42"
+        }
+      ],
+      "lesson": {
+        "title": "Data storytelling with Power BI – How to create amazing data experiences",
+        "channel": "Big Data LDN",
+        "url": "https://www.youtube.com/watch?v=b489cRJpRw0",
+        "duration": "28:21",
+        "why": "說明如何在儀表板之外撰寫敘事摘要，練習把事實、推論與限制分開表達，同時保留可追溯的資料出處，呼應本單元「儀表板不能取代案件系統」的界線。"
+      }
+    }
+  ]
+}
