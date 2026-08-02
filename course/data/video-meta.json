@@ -1,1 +1,401 @@
-{}
+{
+  "0QqsQrt0f40": {
+    "channel": "Avery Smith | Data Analyst",
+    "seconds": 561,
+    "status": "OK",
+    "title": "Build a Data Analyst Portfolio in 9 Minutes (Full Tutorial)",
+    "views": 2436
+  },
+  "0T6zLiWhjvk": {
+    "channel": "Doug Hong",
+    "seconds": 614,
+    "status": "OK",
+    "title": "Identify Duplicate Values in a Table with Power Query",
+    "views": 74870
+  },
+  "0TXDfGtaphQ": {
+    "channel": "CrashPlan",
+    "seconds": 181,
+    "status": "OK",
+    "title": "Data Anonymization Explained: How to Protect Privacy While Keeping Data Useful",
+    "views": 909
+  },
+  "0kd70hFI0vQ": {
+    "channel": "Imarticus Learning",
+    "seconds": 546,
+    "status": "OK",
+    "title": "KYC Risk Assessment Process Explained – Real-World Screening Guide! | Module 3",
+    "views": 1147
+  },
+  "1AO2UivgEz8": {
+    "channel": "The Data and AI Guy",
+    "seconds": 706,
+    "status": "OK",
+    "title": "SQL Joins Explained: How to Avoid the Silent Bugs That Ruin Data",
+    "views": 438
+  },
+  "1JswR_4XUdU": {
+    "channel": "SleekData",
+    "seconds": 406,
+    "status": "OK",
+    "title": "Slowly Changing Dimensions (SCD)  | Types 0, 1, 2, 3, 4 Explained with Real Examples",
+    "views": 662
+  },
+  "1bQexTGPxtU": {
+    "channel": "Gain Skills Business Media Pvt Ltd.",
+    "seconds": 2026,
+    "status": "OK",
+    "title": "Strategies to Reduce AML Transaction Monitoring False Positives",
+    "views": 82
+  },
+  "2KnR0lOH1dk": {
+    "channel": "Quest Means Business",
+    "seconds": 286,
+    "status": "OK",
+    "title": "Danske Bank: Europe's largest money laundering scandal",
+    "views": 11966
+  },
+  "2WV3sIcWNxE": {
+    "channel": "Financial Times",
+    "seconds": 208,
+    "status": "OK",
+    "title": "1MDB scandal: the Malaysian fraud explained",
+    "views": 310623
+  },
+  "3bV9BfB3_Oc": {
+    "channel": "Vijay Perepa",
+    "seconds": 975,
+    "status": "OK",
+    "title": "Ageing Analysis PowerBI using DAX",
+    "views": 40935
+  },
+  "3nekeG68kk8": {
+    "channel": "Matador Software",
+    "seconds": 299,
+    "status": "OK",
+    "title": "Calculating Running Totals in SQL | Cumulative, Average & Partitions",
+    "views": 2223
+  },
+  "4lLPeMC43ZY": {
+    "channel": "MATLAB",
+    "seconds": 313,
+    "status": "OK",
+    "title": "Model Risk Management Lifecycle Overview",
+    "views": 9233
+  },
+  "5FuFSHC0ils": {
+    "channel": "AML UAE",
+    "seconds": 269,
+    "status": "OK",
+    "title": "Understanding the importance of Enhanced Due Diligence as part of the AML Program | AML UAE",
+    "views": 1044
+  },
+  "5N8DgObMmeI": {
+    "channel": "Sharon Smith",
+    "seconds": 297,
+    "status": "OK",
+    "title": "How to Find Duplicates in Excel Fast and Fix Them! (PivotTables and COUNTIFS Trick)",
+    "views": 5102
+  },
+  "6gteQEZ-IZY": {
+    "channel": "European Data Protection Supervisor",
+    "seconds": 129,
+    "status": "OK",
+    "title": "Data Protection ExPLAINed #2 - Data Minimisation and Purpose Limitation",
+    "views": 544
+  },
+  "9dlk-WDg_T4": {
+    "channel": "FinCrime Agent",
+    "seconds": 646,
+    "status": "OK",
+    "title": "Mastering Customer Risk Scoring in AML: Low, Medium, and High Risk",
+    "views": 5059
+  },
+  "A9TOuDZTPDU": {
+    "channel": "Alex The Analyst",
+    "seconds": 477,
+    "status": "OK",
+    "title": "SQL Basics Tutorial For Beginners | Where Statement | 3/4",
+    "views": 367903
+  },
+  "CdntYuPbCy0": {
+    "channel": "Eye on Tech",
+    "seconds": 183,
+    "status": "OK",
+    "title": "What is the Three Lines Model (Risk Management)?",
+    "views": 14102
+  },
+  "Chj8c3jjywA": {
+    "channel": "AML Watcher",
+    "seconds": 3628,
+    "status": "OK",
+    "title": "Navigating the Decline: How AML De-Risking Is Reshaping Correspondent Banki",
+    "views": 215
+  },
+  "ErV6HZykDzE": {
+    "channel": "BI with Mina",
+    "seconds": 376,
+    "status": "OK",
+    "title": "Introduction to SLOWLY CHANGING DIMENSIONS explained with examples",
+    "views": 3854
+  },
+  "GHCCIuYGzpQ": {
+    "channel": "FinCrime Agent",
+    "seconds": 686,
+    "status": "OK",
+    "title": "Do You Know The False Negative and False Positive Meaning ?",
+    "views": 4340
+  },
+  "GTfMnf1XcnU": {
+    "channel": "FinCrime Agent",
+    "seconds": 440,
+    "status": "OK",
+    "title": "What are the 3 LOD in AML?",
+    "views": 11083
+  },
+  "LE_krONrub4": {
+    "channel": "Wall Street Millennial",
+    "seconds": 662,
+    "status": "OK",
+    "title": "The Wells Fargo Fake Account Scandal Explained",
+    "views": 55687
+  },
+  "MxU_FYSSnYU": {
+    "channel": "Guy in a Cube",
+    "seconds": 304,
+    "status": "OK",
+    "title": "How to Setup Row-Level Security (RLS) in Power BI",
+    "views": 354377
+  },
+  "QIvIWRxgiNI": {
+    "channel": "AML UAE",
+    "seconds": 345,
+    "status": "OK",
+    "title": "Unaddressed Matches in Sanctions Screening  What Every Business Needs to Know | AMLUAE",
+    "views": 400
+  },
+  "STVRW9UzS48": {
+    "channel": "David McLachlan",
+    "seconds": 569,
+    "status": "OK",
+    "title": "Business Analysis Explained in Under 10 Minutes",
+    "views": 81679
+  },
+  "SzzrmVeXeZg": {
+    "channel": "Global News",
+    "seconds": 232,
+    "status": "OK",
+    "title": "TD Bank fined $3B by US authorities in money-laundering case",
+    "views": 21523
+  },
+  "T3nrEfQqgaI": {
+    "channel": "TEKNISHA",
+    "seconds": 276,
+    "status": "OK",
+    "title": "Excel Tutorial to Quickly Reconcile two sets of Data",
+    "views": 413733
+  },
+  "TC5qYx77De8": {
+    "channel": "National Crime Agency",
+    "seconds": 269,
+    "status": "OK",
+    "title": "How we use SARs (Suspicious Activity Reports)",
+    "views": 11917
+  },
+  "UCjw488nR_Y": {
+    "channel": "OWOX",
+    "seconds": 924,
+    "status": "OK",
+    "title": "Season 2: Episode #11 | The Art of Asking the Right Questions in Data Analytics",
+    "views": 782
+  },
+  "UlTdwFML25I": {
+    "channel": "WinPure®",
+    "seconds": 132,
+    "status": "OK",
+    "title": "Data Matching for Sanctions Screening",
+    "views": 763
+  },
+  "VpH7Va5MTRc": {
+    "channel": "DataSync Academy",
+    "seconds": 800,
+    "status": "OK",
+    "title": "SQL Project for Beginners | Monthly Sales Trends & MoM Growth Analysis using Window Functions",
+    "views": 336
+  },
+  "XYb5UUopLrA": {
+    "channel": "Financial Times",
+    "seconds": 156,
+    "status": "OK",
+    "title": "How Danske Bank's Estonia branch became a pipeline for dirty money",
+    "views": 43864
+  },
+  "aMInrd67q9A": {
+    "channel": "HowtoExcel.net",
+    "seconds": 177,
+    "status": "OK",
+    "title": "Excel Drop-Down Lists Made Easy: No More Data Validation Errors!",
+    "views": 9073
+  },
+  "aQAb7Cf6keI": {
+    "channel": "U.S. Department of the Treasury",
+    "seconds": 625,
+    "status": "OK",
+    "title": "OFAC Basics: Sanctions List Search",
+    "views": 31127
+  },
+  "b489cRJpRw0": {
+    "channel": "Big Data LDN",
+    "seconds": 1701,
+    "status": "OK",
+    "title": "Data storytelling with Power BI – How to create amazing data experiences",
+    "views": 12993
+  },
+  "b4c47JDYXBo": {
+    "channel": "Professor CPA",
+    "seconds": 761,
+    "status": "OK",
+    "title": "Audit Workpaper Example Using Excel",
+    "views": 36124
+  },
+  "bt2g2ONqcq4": {
+    "channel": "Racklify",
+    "seconds": 382,
+    "status": "OK",
+    "title": "What is the 5 Whys? Root Cause Analysis Explained For Business Problem Solving",
+    "views": 2692
+  },
+  "cYLm__SkCiQ": {
+    "channel": "Learn at Knowstar",
+    "seconds": 349,
+    "status": "OK",
+    "title": "SQL Tutorial | How to Avoid a Divide By Zero Error in SQL | NULLIF",
+    "views": 3913
+  },
+  "co0OMncL8VY": {
+    "channel": "Heimdal®",
+    "seconds": 345,
+    "status": "OK",
+    "title": "Breakdown of the Equifax Data Breach (One of the biggest data breaches in history)",
+    "views": 1551
+  },
+  "dY0LCzspH1U": {
+    "channel": "Professional Advantage Pty Ltd.",
+    "seconds": 402,
+    "status": "OK",
+    "title": "Power BI Feature Focus: Lineage View in the Power BI Service",
+    "views": 1589
+  },
+  "doogqW_Ene8": {
+    "channel": "Yields io",
+    "seconds": 189,
+    "status": "OK",
+    "title": "Model Risk Management Framework",
+    "views": 290
+  },
+  "gojMcILTwhg": {
+    "channel": "Brandon's Excel Tutorials",
+    "seconds": 133,
+    "status": "OK",
+    "title": "Highlight Outliers With Conditional Formatting For Values Above or Below a Given Standard Deviation",
+    "views": 1136
+  },
+  "h0nxCDiD-zg": {
+    "channel": "Kevin Stratvert",
+    "seconds": 2697,
+    "status": "OK",
+    "title": "SQL Tutorial for Beginners",
+    "views": 2987751
+  },
+  "iStZP-vy2s8": {
+    "channel": "FICO",
+    "seconds": 1529,
+    "status": "OK",
+    "title": "Responsible Generative AI in Banking - FICO World 26 | FICO",
+    "views": 278
+  },
+  "ibQ4dPUOd1M": {
+    "channel": "Tookitaki",
+    "seconds": 1160,
+    "status": "OK",
+    "title": "Transaction Monitoring Explained: Scenarios & Thresholds Management in AML",
+    "views": 254
+  },
+  "k4fEvUlqU3U": {
+    "channel": "1littlecoder",
+    "seconds": 1081,
+    "status": "OK",
+    "title": "Python Text Fuzzy Search Tutorial | RapidFuzz FuzzyWuzzy Alternative",
+    "views": 13204
+  },
+  "k9LGRfREuIk": {
+    "channel": "Guy in a Cube",
+    "seconds": 588,
+    "status": "OK",
+    "title": "5 IDEAS to take Power BI reports to the NEXT LEVEL",
+    "views": 285308
+  },
+  "lspX0GlFrVo": {
+    "channel": "The Global Business Channel",
+    "seconds": 1604,
+    "status": "OK",
+    "title": "FATF Recommendation 1 Explained | Risk-Based Approach & National Risk Assessments Explained",
+    "views": 2045
+  },
+  "myzikEUlzNQ": {
+    "channel": "CTV News",
+    "seconds": 325,
+    "status": "OK",
+    "title": "AI chatbots want your personal banking information. What could possibly go wrong?",
+    "views": 2741
+  },
+  "pGotfqn6cQA": {
+    "channel": "Abhishek Agarrwal",
+    "seconds": 1923,
+    "status": "OK",
+    "title": "Power BI - Business Performance KPI Dashboard | Tutorial | DAX | Visualization | Design",
+    "views": 1057
+  },
+  "qt7AWjZpN5E": {
+    "channel": "Dr. Shorful",
+    "seconds": 300,
+    "status": "OK",
+    "title": "How to present your data analysis findings to clients",
+    "views": 1399
+  },
+  "s0YSKiFdj8Q": {
+    "channel": "Midwest.io",
+    "seconds": 2304,
+    "status": "OK",
+    "title": "What's in a Name? Fast Fuzzy String Matching - Seth Verrinder & Kyle Putnam - Midwest.io 2015",
+    "views": 24463
+  },
+  "sekRKT0NYTc": {
+    "channel": "AML Insider",
+    "seconds": 438,
+    "status": "OK",
+    "title": "How to Perform Enhanced Due Diligence (EDD) in 2026",
+    "views": 180
+  },
+  "vJ9zr8Nwp_Y": {
+    "channel": "Curiosity Software",
+    "seconds": 704,
+    "status": "OK",
+    "title": "Synthetic Data Generation Tutorial | Enterprise Test Data",
+    "views": 197
+  },
+  "vgZuTpOj9fE": {
+    "channel": "Christine Jiang",
+    "seconds": 786,
+    "status": "OK",
+    "title": "Create a Standout Project Write-Up | Data Analyst Insights",
+    "views": 44367
+  },
+  "xsg9BDiwiJE": {
+    "channel": "Lucid Software",
+    "seconds": 370,
+    "status": "OK",
+    "title": "Entity Relationship Diagram (ERD) Tutorial - Part 1",
+    "views": 1046767
+  }
+}
