@@ -1,0 +1,12 @@
+screening_id,customer_name,watchlist_name,birth_year,nationality,expected_match,synthetic_record
+S001,Alex Chen,ALEX CHEN,1978,TW,true,true
+S002,Maria-Luisa Vega,MARIA LUISA VEGA,1984,ES,true,true
+S003,Mohamed Al Noor,MOHAMMAD AL-NOUR,1971,AE,true,true
+S004,Li Wei,LEE WEI,1990,TW,false,true
+S005,Anna Petrova,ANA PETROVA,1988,BG,false,true
+S006,Jon Smith,JOHN SMYTH,1965,GB,false,true
+S007,Kumar Raj,Raj Kumar,1976,IN,true,true
+S008,Chen Mei Ling,CHEN MEILING,1982,TW,true,true
+S009,David Wu,DAVID WOO,1979,US,false,true
+S010,Omar Haddad,OMAR AL HADDAD,1993,JO,true,true
+

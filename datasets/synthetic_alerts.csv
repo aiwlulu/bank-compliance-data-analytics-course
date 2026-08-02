@@ -1,0 +1,12 @@
+alert_id,customer_id,scenario,risk_level,status,opened_date,closed_date,outcome,synthetic_record
+A001,C002,cross_border_velocity,high,closed,2026-07-02,2026-07-03,false_positive,true
+A002,C003,profile_deviation,high,escalated,2026-07-03,,needs_review,true
+A003,C004,rapid_movement,high,closed,2026-07-03,2026-07-07,escalated,true
+A004,C006,cross_border_velocity,medium,closed,2026-07-05,2026-07-06,false_positive,true
+A005,C008,high_value_transfer,high,in_review,2026-07-05,,needs_review,true
+A006,C009,profile_deviation,medium,closed,2026-07-06,2026-07-10,false_positive,true
+A007,C010,rapid_movement,medium,new,2026-07-07,,needs_review,true
+A008,C002,cross_border_velocity,high,closed,2026-07-08,2026-07-09,escalated,true
+A009,C004,high_value_transfer,high,in_review,2026-07-09,,needs_review,true
+A010,C007,profile_deviation,medium,closed,2026-07-10,2026-07-12,false_positive,true
+

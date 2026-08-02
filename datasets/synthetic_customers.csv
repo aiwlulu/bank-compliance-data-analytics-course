@@ -1,0 +1,12 @@
+customer_id,customer_type,country_risk,product_risk,channel_risk,pep_flag,beneficial_owner_verified,kyc_review_due,synthetic_record
+C001,individual,low,low,branch,false,true,2026-11-30,true
+C002,corporate,medium,high,online,false,true,2026-08-15,true
+C003,individual,high,medium,online,true,true,2026-07-01,true
+C004,corporate,high,high,relationship_manager,false,false,2026-06-20,true
+C005,individual,low,medium,online,false,true,2027-01-10,true
+C006,corporate,medium,medium,branch,false,true,2026-09-05,true
+C007,individual,medium,low,branch,true,true,2026-08-28,true
+C008,corporate,low,high,online,false,false,2026-07-22,true
+C009,individual,high,low,online,false,true,2026-10-18,true
+C010,corporate,medium,high,relationship_manager,false,true,2026-12-01,true
+

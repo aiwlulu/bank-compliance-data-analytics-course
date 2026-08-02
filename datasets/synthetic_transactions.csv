@@ -1,0 +1,14 @@
+transaction_id,customer_id,transaction_date,amount_twd,direction,counterparty_country,cross_border,channel,synthetic_record
+T001,C001,2026-07-01,18000,out,TW,false,mobile,true
+T002,C002,2026-07-01,480000,out,SG,true,online,true
+T003,C002,2026-07-02,470000,out,SG,true,online,true
+T004,C003,2026-07-02,95000,in,HK,true,wire,true
+T005,C004,2026-07-03,760000,in,TW,false,branch,true
+T006,C004,2026-07-03,745000,out,US,true,wire,true
+T007,C005,2026-07-04,12000,out,TW,false,mobile,true
+T008,C006,2026-07-04,230000,out,JP,true,online,true
+T009,C007,2026-07-05,32000,in,TW,false,atm,true
+T010,C008,2026-07-05,610000,out,AE,true,wire,true
+T011,C009,2026-07-06,88000,out,GB,true,online,true
+T012,C010,2026-07-06,290000,in,TW,false,branch,true
+
