@@ -32,7 +32,7 @@
           "title": "SQL Basics Tutorial For Beginners | Where Statement | 3/4",
           "channel": "Alex The Analyst",
           "url": "https://www.youtube.com/watch?v=A9TOuDZTPDU",
-          "duration": "9:51"
+          "duration": "7:57"
         },
         {
           "name": "JOIN 膨脹除錯演練",
@@ -49,7 +49,7 @@
         "title": "SQL Tutorial for Beginners",
         "channel": "Kevin Stratvert",
         "url": "https://www.youtube.com/watch?v=h0nxCDiD-zg",
-        "duration": "44:09",
+        "duration": "44:57",
         "why": "從資料表與欄位概念開始，依序示範 SELECT、WHERE、JOIN、ORDER BY、SUM、COUNT 與 GROUP BY；不要求程式背景，適合作為第一次接觸 SQL 的完整入口。"
       }
     },
