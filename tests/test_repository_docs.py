@@ -23,6 +23,21 @@ class RepositoryDocsTest(unittest.TestCase):
                 continue
             self.assertTrue((ROOT / target).exists(), target)
 
+    def test_readme_and_og_describe_the_published_course_inventory(self):
+        readme = (ROOT / "README.md").read_text()
+        og = (ROOT / "src/web/og.html").read_text()
+
+        for phrase in (
+            "https://bank-compliance-data-analytics-course.pages.dev/",
+            "20 堂核心講解",
+            "40 支延伸影片",
+            "3 項分析原則",
+        ):
+            self.assertIn(phrase, readme)
+
+        for phrase in ("20</b><span>堂核心講解", "40</b><span>支延伸影片", "3</b><span>項分析原則"):
+            self.assertIn(phrase, og)
+
     def test_repository_has_no_reference_course_identity(self):
         files = [
             *ROOT.glob("*.md"),

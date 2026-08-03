@@ -26,7 +26,12 @@ class CourseIdentityTest(unittest.TestCase):
         for topic in ("法遵", "資料", "KYC", "AML", "制裁", "Power BI", "Capstone"):
             self.assertIn(topic, titles)
 
+    def test_landing_copy_matches_the_current_learning_inventory(self):
+        cta = self.config["landing"]["ctaLede"]
+        self.assertIn("20 堂核心講解", cta)
+        self.assertIn("40 支延伸影片", cta)
+        self.assertIn("3 項分析原則", cta)
+
 
 if __name__ == "__main__":
     unittest.main()
-
